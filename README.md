@@ -1,0 +1,61 @@
+# Interexa
+
+**Where Interests Become Connections.**
+
+**Vision:** Universal Intelligent Ecosystem.
+
+Interexa is an independent, interest-driven intelligent discovery and connection ecosystem within the broader Jamilsoft ecosystem. It is intended to help people and entities discover relevant knowledge, people, communities, projects, products, services, opportunities, and useful actions based on interests, intentions, goals, capabilities, constraints, and context.
+
+Interexa is **not primarily another social network, marketplace, or directory**. Social publishing, interactions, communities, discovery, and transactions are capabilities within a wider intelligence-led system.
+
+## Product principles
+
+- Understand actionable interests, not just topic labels.
+- Connect interests to intentions, goals, capabilities, capability gaps, pathways, actions, outcomes, and feedback.
+- Reason with verified personal context and distinguish it from observations and inferences.
+- Respect social, local, technical, economic, geographic, temporal, and global constraints.
+- Separate global quality/trust from contextual suitability.
+- Use evidence-aware ranking and represent uncertainty.
+- Learn from explicit corrections, preferences, and permitted behavioral evidence at different strengths.
+- Support adaptive agentic assistance within user-defined permissions and risk controls.
+- Preserve user control, traceability, privacy, and accountability.
+
+## Ecosystem boundaries
+
+1. **Jamilsoft Studio** — development and production environment.
+2. **JamilX** — reusable backend foundation and shared services.
+3. **Interexa** — independent user-facing product, experience, intelligence, and roadmap.
+
+Interexa should remain modular. Existing Jamilsoft products may integrate through APIs where appropriate; they must not be forced into one monolithic application.
+
+## Development direction
+
+The target is a mature, full-functional platform developed privately and progressively. This is not an investor-demo or early-validation MVP exercise.
+
+Expected lifecycle:
+
+1. Establish the product and technical foundation.
+2. Develop the full platform capabilities.
+3. Integrate appropriate Jamilsoft services and products.
+4. Populate content, entities, and data.
+5. Develop and mature intelligence systems.
+6. Test and mature end-to-end functionality.
+7. Complete quality, privacy, and security audits.
+8. Prepare for public launch.
+
+## Documentation map
+
+- [Vision and product definition](docs/01-vision-and-product-definition.md)
+- [System architecture principles](docs/02-system-architecture.md)
+- [Intelligence and personal context](docs/03-intelligence-and-personal-context.md)
+- [Content, entities, Interns, and feeds](docs/04-content-entities-interns-and-feeds.md)
+- [Wallets and value circulation](docs/05-wallets-and-value-circulation.md)
+- [Trust, ranking, and safety](docs/06-trust-ranking-and-safety.md)
+- [Development survey](docs/surveys/development-survey.md)
+- [Open decisions and roadmap](docs/08-open-decisions-and-roadmap.md)
+
+## Status
+
+This repository is the foundational research and product-specification repository. Survey decisions are progressively incorporated into these documents. Unanswered questions, proposed designs, assumptions, and confirmed decisions must remain distinguishable.
+
+**Survey continuation:** Question 13 is currently pending. Continue one major question at a time; do not restart the survey.
