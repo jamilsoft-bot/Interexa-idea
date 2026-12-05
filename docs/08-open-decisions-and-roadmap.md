@@ -40,7 +40,8 @@ This document prevents unresolved matters from being mistaken for established re
 
 ### Platform architecture
 - Programming languages, frameworks, databases, storage, search, queues/events, hosting, and deployment.
-- Exact JamilX API/service boundaries.
+- Exact JamilX API/service boundaries and whether/how Interexa will consume Jamilsoft shared services.
+- Product-to-product integration contracts and portfolio-wide identity, billing, notification, and data-sharing boundaries.
 - Authentication, authorization, multi-tenant/entity permissions.
 - External data sources and integration policy.
 - Observability, backup, disaster recovery, and scaling model.
