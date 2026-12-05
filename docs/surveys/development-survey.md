@@ -21,16 +21,14 @@ This document consolidates the original survey checkpoint and the decisions made
 ### Positioning
 - Product: Interexa.
 - Tagline: “Where Interests Become Connections.”
-- Vision: Universal Intelligent Ecosystem.
-- Independent product/brand within the Jamilsoft ecosystem.
-- Independence means distinct identity, product logic, UX, roadmap, and operational modularity; it does not currently imply a separate legal company.
+- Vision: An intelligent platform that connects people, knowledge, entities, and opportunities through actionable interests.
+- Interexa is a Jamilsoft Technologies platform/product, not an independent platform or ecosystem.
+- It retains a distinct product identity, domain model, UX, and modular implementation while remaining part of the Jamilsoft portfolio.
 
-### Three-part ecosystem
-1. Jamilsoft Studio — production/development environment.
-2. JamilX — reusable backend/foundation.
-3. Interexa — independent user-facing intelligent discovery and connection ecosystem.
+### Jamilsoft Technologies relationship
+Interexa is part of the Jamilsoft Technologies product portfolio. Jamilsoft Technologies provides strategic direction and portfolio governance. Jamilsoft Studio is a development/production environment; JamilX is a separate PHP framework and potential technical extension/foundation where explicitly integrated. Interexa remains a distinct product, not an independent ecosystem.
 
-Existing Jamilsoft products should remain independently operable and may integrate through APIs. Avoid a monolith.
+Relevant Jamilsoft products and shared services should integrate through explicit APIs and contracts. Preserve modular boundaries and avoid a forced monolith.
 
 ### Development lifecycle
 Foundation → full platform development → internal integration → content/data population → intelligence development → functional maturation → quality/security audit → public launch.
@@ -217,6 +215,8 @@ After Q13, continue one major question at a time. Areas to establish include:
 - Monetization and public launch/maturation.
 
 ## Change log
+
+- 2026-12-05: Updated Interexa's positioning: it is a Jamilsoft Technologies platform/product, not an independent platform or ecosystem. Clarified the relationship to Jamilsoft Studio and JamilX.
 
 - 2026-11-30: Initial checkpoint established foundational product direction and intelligence/ranking/autonomy concepts.
 - 2026-12-01: Recorded Q6–Q12 decisions, Intern publishing requirements, three-wallet requirement, directional connection-count concept, and Q13 as pending.
