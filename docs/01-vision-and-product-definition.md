@@ -4,10 +4,10 @@
 
 - **Name:** Interexa
 - **Tagline:** Where Interests Become Connections.
-- **Vision:** Universal Intelligent Ecosystem.
-- **Product position:** Independent user-facing product within the Jamilsoft ecosystem.
+- **Vision:** An intelligent platform that connects people, knowledge, entities, and opportunities through actionable interests.
+- **Product position:** A Jamilsoft Technologies platform and product within the Jamilsoft ecosystem.
 
-Product independence means a distinct identity, product logic, user experience, roadmap, and operational modularity. It does not currently imply separate ownership or a separate legal company.
+Interexa is not an independent platform or ecosystem. It has a distinct product identity, product logic, user experience, and modular architecture while remaining strategically and organizationally part of Jamilsoft Technologies.
 
 ## What Interexa is
 
