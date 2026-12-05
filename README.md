@@ -2,9 +2,9 @@
 
 **Where Interests Become Connections.**
 
-**Vision:** Universal Intelligent Ecosystem.
+**Vision:** An intelligent platform that connects people, knowledge, entities, and opportunities through actionable interests.
 
-Interexa is an independent, interest-driven intelligent discovery and connection ecosystem within the broader Jamilsoft ecosystem. It is intended to help people and entities discover relevant knowledge, people, communities, projects, products, services, opportunities, and useful actions based on interests, intentions, goals, capabilities, constraints, and context.
+Interexa is a Jamilsoft Technologies platform: an interest-driven intelligent discovery and connection product within the Jamilsoft ecosystem. It is not an independent platform or ecosystem. It is intended to help people and entities discover relevant knowledge, people, communities, projects, products, services, opportunities, and useful actions based on interests, intentions, goals, capabilities, constraints, and context.
 
 Interexa is **not primarily another social network, marketplace, or directory**. Social publishing, interactions, communities, discovery, and transactions are capabilities within a wider intelligence-led system.
 
@@ -20,13 +20,11 @@ Interexa is **not primarily another social network, marketplace, or directory**.
 - Support adaptive agentic assistance within user-defined permissions and risk controls.
 - Preserve user control, traceability, privacy, and accountability.
 
-## Ecosystem boundaries
+## Jamilsoft Technologies relationship
 
-1. **Jamilsoft Studio** — development and production environment.
-2. **JamilX** — reusable backend foundation and shared services.
-3. **Interexa** — independent user-facing product, experience, intelligence, and roadmap.
+Interexa is part of the Jamilsoft Technologies product portfolio. Jamilsoft Technologies owns its strategic direction and governs its place within the wider ecosystem. Interexa retains a distinct product identity, domain model, user experience, and modular architecture; product-level distinction does not make it an independent ecosystem or organization.
 
-Interexa should remain modular. Existing Jamilsoft products may integrate through APIs where appropriate; they must not be forced into one monolithic application.
+Interexa should integrate with relevant Jamilsoft products and shared services through clearly defined APIs and contracts. Integration should preserve modularity and avoid a forced monolithic application.
 
 ## Development direction
 
