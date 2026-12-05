@@ -2,15 +2,16 @@
 
 ## Ecosystem placement
 
-Interexa belongs to a three-part Jamilsoft ecosystem:
+Interexa is a product within the Jamilsoft Technologies ecosystem, not an independent ecosystem. Jamilsoft Technologies provides the organizational, strategic, and portfolio-level direction. Interexa remains a distinct product with its own domain model, user experience, and modular implementation.
 
-| Layer | Responsibility |
+| Jamilsoft component | Relationship to Interexa |
 |---|---|
-| Jamilsoft Studio | Environment for building, operating, and maintaining the ecosystem. |
-| JamilX | Reusable backend foundation, infrastructure, and shared services. |
-| Interexa | Independent user-facing intelligent discovery and connection product. |
+| Jamilsoft Technologies | Parent company/technology ecosystem responsible for strategic direction and portfolio governance. |
+| Jamilsoft Studio | Development and production environment that may be used to build and maintain Interexa. |
+| JamilX | Separate PHP framework and potential technical extension/foundation where explicitly integrated; not the same product as Jamilsoft Studio. |
+| Interexa | Intelligent discovery and connection platform within the Jamilsoft product portfolio. |
 
-Interexa must retain its own product identity, logic, user experience, and roadmap. Existing Jamilsoft products remain independently operable and may integrate through APIs. Avoid a forced monolith.
+Interexa should integrate with relevant Jamilsoft products and shared services through explicit APIs and contracts. Preserve modular boundaries; ecosystem integration does not require a monolith.
 
 ## Architectural principles
 
