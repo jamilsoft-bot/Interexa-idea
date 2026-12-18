@@ -32,6 +32,37 @@ The user established the following decisions during the separate technology-stac
 
 PHP 8+ is confirmed as the runtime baseline. The minimum supported PHP 8.x release and runtime compatibility matrix remain open. The decisions do **not** settle framework internals, frontend stack, database, API architecture, specialized service technologies, or deployment topology. Selective future reuse of upstream JamilX code is not assumed and would require an explicit decision.
 
+## Backend foundation checkpoint — 2026-12-18
+
+**Status: foundational backend requirements passed; detailed backend engineering specification remains open.**
+
+The separate technology-stack discussion and source-level review of JamilX `Jx-with-webSocket` establish a coherent backend foundation:
+
+- PHP is the selected backend language, with PHP 8+ as the current baseline.
+- JamilX is the selected framework origin; its fork becomes independently owned and maintained as Interexa Framework.
+- The framework is exclusive to Interexa, transitions gradually from inherited JamilX naming, and does not automatically track upstream JamilX.
+- The inherited Service / Action / Container / Prototype model, Apps modularity, scripts extension boundary, and useful CLI/database/task foundations are suitable to preserve and evolve.
+- The existing HTTP routing model should be evolved incrementally, not replaced wholesale by an unrelated architecture.
+- WebSocket is planned as an optional independent CLI process, not a dependency of normal HTTP operation. The current branch contains scaffolding and plans, not a working WebSocket server.
+- The Task Engine is a candidate workflow foundation requiring further verification and, for durable workflows, additional persistence/reliability capabilities.
+- Amelio integration exists in the reviewed branch but has not been selected as a mandatory Interexa dependency. Interexa domain intelligence remains a distinct responsibility.
+
+This checkpoint means the **choice of backend language, framework lineage, ownership model, scope, and broad architectural foundation is sufficiently established to move on from foundational backend selection**. It does not mean backend implementation is complete or production-ready.
+
+### Remaining backend engineering decisions and verification
+
+- Minimum supported PHP 8.x version and runtime compatibility matrix. The reviewed branch documents PHP 8.1+ for its current Fiber-based Task Engine; this must be reconciled with the broad PHP 8+ baseline before implementation relies on those features.
+- Routing enhancements, module registration/loading, dependency rules, and framework internal contracts.
+- Database engine, data model, migrations, transaction strategy, and data-access approach.
+- Authentication, authorization, sessions, identity federation, privacy enforcement, and audit trails.
+- Durable background execution, queues, retries, scheduling, failure recovery, and observability.
+- WebSocket protocol implementation, security, process supervision, hosting feasibility, and integration boundary.
+- API conventions/versioning, cache, search/vector retrieval, file/object storage, and event infrastructure.
+- Automated testing, security review, deployment, backup, scaling, and disaster recovery.
+- Selective adoption, adaptation, or omission of individual components from the JamilX branch.
+
+The JamilX branch assessment is recorded in [System Architecture Principles](02-system-architecture.md). It is a source-level suitability review, not a complete runtime, security, or production-readiness audit.
+
 ## Known open product decisions
 
 ### Interns and publishing
