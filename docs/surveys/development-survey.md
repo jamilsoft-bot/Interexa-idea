@@ -305,3 +305,23 @@ The separate frontend technology discussion has established these decisions:
 Supporting libraries suggested during discussion, including Zustand and TanStack Query, remain candidates rather than individually confirmed choices.
 
 This frontend foundation discussion is recorded separately from the product development survey. The product survey remains paused at **Q21**, which has been presented but not answered. Do not advance or alter the product survey position as a result of these frontend decisions.
+
+
+## Infrastructure technology discussion checkpoint — 2026-12-18
+
+The separate infrastructure discussion established these user-selected decisions:
+
+- Primary database: **A — MySQL / MariaDB**.
+- Cache and performance: **D — Hybrid** (Redis complements the relational database).
+- Search and semantic retrieval: **D — Hybrid** (database-native/structured search plus dedicated search infrastructure when justified).
+- Background jobs and queues: **D — Hybrid** (database/Redis-backed queues initially as hosting permits; dedicated broker only when justified).
+- File and media storage: **A — Local server storage for now**.
+- Real-time infrastructure: **D first, A when necessary** (HTTP polling initially; independent native PHP WebSocket process only when needed).
+- Security and identity: **C — Hybrid** (native Interexa identity/security with optional external identity providers).
+- Hosting and deployment: **A — Shared hosting**.
+- Monitoring, backups and disaster recovery: **A — Basic** (application error logs and basic database backups with manual management).
+- Testing and quality assurance: **A — Manual testing**.
+
+Shared-hosting compatibility is an explicit initial constraint. Redis, persistent queue workers, dedicated brokers, custom daemons, and WebSocket processes must not be mandatory for initial operation. Detailed versions, service implementations, backup retention/restoration, security policies, and testing procedures remain open.
+
+This infrastructure discussion is separate from the product development survey. The product survey remains paused at **Q21**, which has been presented but not answered. Do not advance or alter the product survey position as a result of these infrastructure decisions.
