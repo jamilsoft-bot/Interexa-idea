@@ -135,4 +135,14 @@ Participation must respect:
 
 Intelligent discovery and invitations do not authorize Interexa to bypass audience settings or grant access that would otherwise be unavailable.
 
-The detailed invitation, acceptance, contribution, progress, and completion lifecycle remains to be established.
+### Adaptive contribution structure
+
+**Q15 decision: D — Adaptive contribution structure.**
+
+Interexa determines the appropriate contribution structure based on the purpose and nature of the Intern:
+- Simple discussions and responses can remain informal.
+- Projects, collaborations, and other suitable activities can use structured workflows.
+
+Not every interaction should become a formal task or commitment. Exact triggers, workflow templates, milestones, deliverables, progress tracking, and completion criteria remain open for later specification.
+
+Who controls the structure and any subsequent changes is a separate unresolved decision.
