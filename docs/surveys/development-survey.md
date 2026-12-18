@@ -219,6 +219,20 @@ If an author becomes inactive or abandons a collaborative Intern, active contrib
 
 Every contributor is eligible to vote, regardless of whether they are currently active. This establishes contribution history, rather than current activity, as the eligibility basis. The definition of a qualifying contributor and the remaining voting mechanics are still open.
 
+## Backend foundation review — 2026-12-18
+
+The separate backend technology discussion has passed its foundational selection stage. Review of JamilX `Jx-with-webSocket` supports using it as the starting foundation for the independently owned Interexa Framework.
+
+Recorded assessment:
+- Preserve and evolve JamilX's Service / Action / Container / Prototype conventions, Apps modularity, scripts extension boundary, and useful CLI/database/task foundations.
+- Evolve the inherited HTTP router incrementally rather than replacing it wholesale.
+- Keep WebSocket optional and independent from normal HTTP requests. The current branch contains a scaffold and implementation plan; it does not yet contain a working WebSocket server.
+- Treat the Task Engine as a promising candidate requiring further reliability and persistence review.
+- Treat Amelio as an existing integration candidate, not a mandatory Interexa dependency or a substitute for Interexa's own domain intelligence.
+- The review is source-level, not a complete runtime or security audit.
+
+Backend foundation selection is considered passed. This does not close detailed engineering decisions such as minimum PHP 8.x version, database, authentication/authorization, durable background execution, routing/module-loading improvements, API conventions, deployment, testing, and security verification. In particular, the reviewed branch documents PHP 8.1+ for its current Fiber-based Task Engine; this must be reconciled with the broader PHP 8+ baseline before adopting that component.
+
 ## Survey checkpoint — 2026-12-18
 
 The survey is paused at Q21. Q20 is the latest answered question. Q21 has been presented but has not been answered; do not treat any option as selected. Resume from Q21 when the user explicitly returns to the survey. This checkpoint does not close or cancel the survey.
