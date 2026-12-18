@@ -94,3 +94,21 @@ The frontend foundation has been selected:
 - Hybrid API communication: REST, WebSocket, and justified specialized protocols.
 
 Detailed frontend engineering decisions remain open. See [System Architecture Principles](docs/02-system-architecture.md) and [Open Decisions and Roadmap](docs/08-open-decisions-and-roadmap.md).
+
+
+## Infrastructure direction
+
+Initial infrastructure decisions have been recorded:
+
+- **Database:** MySQL / MariaDB.
+- **Cache:** hybrid; Redis supplements the database when available and needed.
+- **Search:** hybrid; database search plus dedicated retrieval infrastructure when justified.
+- **Background jobs:** hybrid queue strategy, subject to hosting capabilities.
+- **Files/media:** local server storage initially.
+- **Real-time:** HTTP polling first; independent native PHP WebSocket process only when necessary.
+- **Identity/security:** native Interexa identity with optional external identity providers.
+- **Hosting:** shared hosting initially.
+- **Monitoring/backups:** basic application error logs and database backups with manual management.
+- **Testing:** manual testing initially.
+
+The initial deployment must remain workable on shared hosting without assuming Redis, persistent workers, custom daemons, or WebSocket support. Detailed implementation specifications remain open. See [System Architecture Principles](docs/02-system-architecture.md) and [Open Decisions and Development Roadmap](docs/08-open-decisions-and-roadmap.md).
