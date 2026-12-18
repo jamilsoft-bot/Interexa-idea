@@ -239,3 +239,37 @@ Still open: minimum MySQL version; final public identifier format; detailed nami
 
 The separate product survey remains paused at Q21. These engineering decisions do not advance that survey.
 
+## Backend engineering decisions — database specification
+
+Confirmed on 2026-12-18:
+
+| Decision | Selected direction |
+|---|---|
+| Minimum PHP | PHP 8.2 |
+| Database engine | MySQL |
+| Minimum MySQL version | Open pending shared-hosting compatibility checks |
+| Database access | MySQLi for inherited JamilX `$Jx_db` components; PDO for new Interexa upgrades |
+| Database organization | One primary database; logically separated module-owned tables |
+| Schema changes | PHP migration runner and version-controlled SQL migrations |
+| Transactions | Transactions for related database changes, with appropriate exceptions for external side effects |
+| Naming | Independent Interexa naming standard |
+| Table prefixes | Module-specific prefixes |
+| Identifiers | Internal auto-increment IDs plus public UUID v7 |
+| Relationships | Hybrid: database foreign keys where appropriate; application-level handling for special cases |
+| Connections | Shared primary connection by default; separate connections only when justified |
+| Configuration | Reuse existing JamilX configuration system |
+| Error diagnostics | Detailed database errors for development/debugging; sensitive details must not be exposed to ordinary public users in production |
+| Database outages | Retry suitable transient failures and gracefully preserve database-independent functionality; fail safely when recovery fails |
+
+### Follow-up engineering work
+
+- Verify the minimum MySQL version against the actual shared-hosting environment.
+- Define module naming grammar and public identifier generation/uniqueness enforcement.
+- Specify migration locking, ordering, failure recovery, and rollback strategy.
+- Define foreign-key exceptions, deletion/update behaviour, and integrity validation.
+- Specify connection lifecycle and any justified separate-connection cases.
+- Document how Interexa extends, but does not replace, JamilX configuration.
+- Define controlled diagnostic access, production logging, retry/backoff limits, idempotency requirements, and graceful-degradation boundaries.
+
+These are implementation specifications still to be resolved; they do not change the selected architectural decisions.
+
