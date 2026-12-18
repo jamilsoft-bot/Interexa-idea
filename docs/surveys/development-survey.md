@@ -344,3 +344,26 @@ The exact minimum MySQL version, detailed naming grammar, UUID-versus-ULID publi
 
 This engineering discussion is separate from the product development survey. The product survey remains paused at **Q21**, which has been presented but not answered. These backend decisions do not advance or alter that survey position.
 
+## Backend engineering specification — database decisions
+
+The separate detailed backend engineering discussion has confirmed these decisions:
+
+1. **Minimum PHP version:** PHP 8.2.
+2. **Database engine:** MySQL; minimum supported version remains open pending shared-hosting compatibility checks.
+3. **Database access:** Preserve MySQLi for inherited JamilX components using `$Jx_db`; use PDO for new Interexa upgrades.
+4. **Database organization:** One primary database with logically separated, module-owned tables.
+5. **Schema management:** PHP migration runner with version-controlled SQL migrations.
+6. **Transactions:** Transactions for operations involving multiple related database changes, with appropriate exceptions for external side effects.
+7. **Naming:** Independent Interexa database naming standard.
+8. **Table prefixes:** Module-specific prefixes.
+9. **Identifiers:** Internal auto-increment IDs plus public UUID v7 identifiers.
+10. **Relationships:** Hybrid foreign-key strategy — use MySQL foreign-key constraints where appropriate and application-level handling for special relationships, with PHP-side validation.
+11. **Connections:** Shared primary connection by default; separate connections only when technically justified.
+12. **Configuration:** Reuse the existing JamilX configuration system; extend it only for genuine Interexa requirements.
+13. **Database errors:** Detailed diagnostics selected for development/debugging. Sensitive database details must not be exposed to ordinary public users in production.
+14. **Database outages:** **C + D combined** — retry appropriate transient connection failures, fail safely when recovery is unsuccessful, and preserve database-independent functionality where possible. Do not blindly retry non-idempotent writes.
+
+Open implementation details include minimum MySQL version, naming grammar, migration failure/locking policy, foreign-key exceptions and deletion rules, connection lifecycle, configuration extensions, diagnostic access controls, retry/backoff and idempotency, and graceful-degradation boundaries.
+
+This backend engineering discussion is separate from the product development survey. The product survey remains paused at Q21; these decisions do not advance or alter that survey position.
+
