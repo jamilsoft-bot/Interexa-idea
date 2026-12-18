@@ -4,11 +4,11 @@ This document prevents unresolved matters from being mistaken for established re
 
 ## Current survey position
 
-- Q6–Q15 have recorded decisions.
+- Q6–Q16 have recorded decisions.
 - Q13 selected the combined social, economic, and productive interaction scope (A+B+C); custom interaction types from option D were not selected.
 - Q14 selected intelligent participation (D): Interexa may identify and invite useful contributors, while users can independently initiate permitted interactions, subject to privacy and permissions.
 - Q15 selected adaptive contribution structure (D): Interexa chooses an appropriate level of structure based on Intern purpose; informal interactions remain informal while suitable projects/collaborations can use structured workflows.
-- Q16, control of contribution structure, is pending.
+- Q16 selected joint agreement (C): authors and contributors jointly agree on contribution structure and changes; Interexa may facilitate but does not unilaterally determine the agreement.\n- Q17 is pending.
 - Continue one major question at a time.
 
 ## Known open product decisions
@@ -18,7 +18,7 @@ This document prevents unresolved matters from being mistaken for established re
 - Detailed Intern editing, deletion, archiving, expiry, versioning, and moderation lifecycle.
 - Detailed interaction mechanics, contribution workflows, invitation/acceptance rules, progress tracking, initiation permissions, and participation eligibility.
 - Triggers and templates for structured contributions; milestones, deliverables, progress tracking, and completion criteria.
-- Who controls contribution structure and changes to it.
+- Rules for recording agreement, handling disagreements, and managing changes when contributors join or leave.
 - Whether Interns can be reshared, quoted, embedded, or collaboratively authored.
 - Detailed audience options, defaults, and per-format restrictions.
 - How authors may revise audience boundaries after publication.
