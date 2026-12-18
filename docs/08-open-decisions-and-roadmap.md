@@ -4,13 +4,13 @@ This document prevents unresolved matters from being mistaken for established re
 
 ## Current survey position
 
-- Q6–Q18 have recorded decisions.
+- Q6–Q19 have recorded decisions.
 - Q13 selected the combined social, economic, and productive interaction scope (A+B+C); custom interaction types from option D were not selected.
 - Q14 selected intelligent participation (D): Interexa may identify and invite useful contributors, while users can independently initiate permitted interactions, subject to privacy and permissions.
 - Q15 selected adaptive contribution structure (D): Interexa chooses an appropriate level of structure based on Intern purpose; informal interactions remain informal while suitable projects/collaborations can use structured workflows.
 - Q16 selected joint agreement (C): authors and contributors jointly agree on contribution structure and changes; Interexa may facilitate.
 - Q17 selected author decision authority (A): when participants disagree about contribution requirements, deadlines, or changes, the Intern author has final decision-making authority over the contribution structure.
-- Q18 selected conditional withdrawal (B): contributors may withdraw, but existing commitments must first be resolved.\n- Continue one major question at a time. The next survey question is Q19.
+- Q18 selected conditional withdrawal (B): contributors may withdraw, but existing commitments must first be resolved.\n- Q19 selected contributor takeover of an abandoned Intern, subject to a required vote (B). Voting eligibility, quorum, threshold, timing, and the scope of transferred authority remain open.\n- Continue one major question at a time. The next survey question is Q20.
 
 ## Known open product decisions
 
@@ -19,7 +19,7 @@ This document prevents unresolved matters from being mistaken for established re
 - Detailed Intern editing, deletion, archiving, expiry, versioning, and moderation lifecycle.
 - Detailed interaction mechanics, contribution workflows, invitation/acceptance rules, progress tracking, initiation permissions, and participation eligibility.
 - Triggers and templates for structured contributions; milestones, deliverables, progress tracking, and completion criteria.
-- Boundaries of author decision authority, dispute handling, and platform-level protections.\n- How existing commitments are identified and resolved before contributor withdrawal, including deliverables, handover, deadlines, and renegotiation.
+- Boundaries of author decision authority, dispute handling, and platform-level protections.\n- How existing commitments are identified and resolved before contributor withdrawal, including deliverables, handover, deadlines, and renegotiation.\n- How author inactivity/abandonment is established and challenged.\n- Voting eligibility, quorum, threshold, abstentions/ties, voting period, notification, and authority transfer when contributors seek control of an abandoned Intern.
 - How contribution agreements and changes are recorded and communicated.
 - How disagreements are escalated or reviewed where appropriate.
 - Whether Interns can be reshared, quoted, embedded, or collaboratively authored.
