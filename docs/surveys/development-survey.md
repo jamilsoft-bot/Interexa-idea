@@ -3,7 +3,7 @@
 **Status:** In progress  
 **Checkpoint baseline:** 2026-11-30  
 **Continuation updated:** 2026-12-18  
-**Current position:** Question 16
+**Current position:** Question 17
 
 This document consolidates the original survey checkpoint and the decisions made during its continuation. It is the working record for product discovery and architecture.
 
@@ -167,9 +167,9 @@ The confirmed interaction scope includes:
 The user selected the combined scope of A, B and C. Option D's additional provision for custom interaction types was not selected. This does not prevent later consideration of specific additional interaction types through a separate decision.
 
 ### Q14 — Intern interaction initiation and participation
-**Status: PENDING.**
+**Selected: D — Intelligent participation.**
 
-The next question will establish who may initiate interactions and contributions, and whether participation is limited to the Intern's author, its audience, or other eligible users/entities.
+Interexa identifies potentially useful contributors and may invite relevant people/entities to participate. Users can also independently initiate permitted interactions. Participation remains subject to privacy, audience boundaries, eligibility, and permission rules. Intelligent invitations do not override an author's audience settings or grant otherwise unavailable access.
 
 ## Next survey areas
 
@@ -205,7 +205,7 @@ For every future decision:
 
 ## Change log
 
-- 2026-12-18: Recorded Q15: adaptive contribution structure (D). Interexa selects an appropriate level of structure based on Intern purpose; informal interactions remain informal while suitable projects/collaborations can use structured workflows. Advanced survey position to Q16.
+- 2026-12-18: Recorded Q16: authors and contributors jointly agree on contribution structure and changes (C). Advanced survey position to Q17.\n- 2026-12-18: Recorded Q15: adaptive contribution structure (D). Interexa selects an appropriate level of structure based on Intern purpose; informal interactions remain informal while suitable projects/collaborations can use structured workflows. Advanced survey position to Q16.
 - 2026-12-18: Recorded Q14: intelligent participation (D), combining Interexa-discovered contributor invitations with independently initiated permitted interactions under privacy and permission rules. Advanced survey position to Q15.
 - 2026-12-18: Recorded Q13: combined social, economic, and productive interactions (A+B+C). Custom interaction types from D were not selected. Advanced survey position to Q14.
 - 2026-12-05: Updated Interexa's positioning: it is a Jamilsoft Technologies platform/product, not an independent platform or ecosystem. Clarified the relationship to Jamilsoft Studio and JamilX.
