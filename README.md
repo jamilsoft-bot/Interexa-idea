@@ -67,6 +67,12 @@ Expected lifecycle:
 - [Development survey](docs/surveys/development-survey.md)
 - [Open decisions and roadmap](docs/08-open-decisions-and-roadmap.md)
 
+## Backend foundation status
+
+The foundational backend direction has been established: PHP 8+, an independently maintained Interexa-owned fork of JamilX, and preservation/evolution of the inherited JamilX architecture. A source-level review of the `Jx-with-webSocket` branch supports its suitability as the starting foundation. Backend foundation selection is considered passed; detailed implementation decisions, compatibility choices, security review, and runtime verification remain open. The WebSocket component in that branch is currently a scaffold, not a working server.
+
+See [System Architecture Principles](docs/02-system-architecture.md) and [Open Decisions and Roadmap](docs/08-open-decisions-and-roadmap.md) for the assessment and remaining work.
+
 ## Status
 
 This repository is the foundational research and product-specification repository. Survey decisions are progressively incorporated into these documents. Unanswered questions, proposed designs, assumptions, and confirmed decisions must remain distinguishable.
