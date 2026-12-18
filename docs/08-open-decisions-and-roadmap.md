@@ -222,3 +222,20 @@ Database engine/version and migrations; Redis deployment and cache policy; dedic
 
 The infrastructure foundation is recorded as selected, but this is not a production-readiness approval. The product development survey remains paused at Q21; infrastructure decisions do not answer or advance that survey.
 
+## Backend engineering specification checkpoint — 2026-12-18
+
+User-confirmed decisions to date:
+- Minimum PHP version: **PHP 8.2**.
+- Database engine: **MySQL**; minimum MySQL version remains open pending shared-hosting compatibility checks.
+- Database access: **MySQLi + PDO**. Preserve inherited JamilX components using `$Jx_db`; use PDO for new Interexa upgrades.
+- Database organization: **one primary database with module-owned tables**.
+- Schema changes: **PHP migration runner + version-controlled SQL migrations**.
+- Multi-step data integrity: **transactions for related database changes**, with appropriate exceptions for external side effects.
+- Naming: **independent Interexa database naming standard**.
+- Table prefixes: **module-specific prefixes**.
+- Identifiers: **hybrid internal auto-increment IDs plus public UUID/ULID identifiers**.
+
+Still open: minimum MySQL version; final public identifier format; detailed naming grammar; migration failure/rollback policy; transaction and external-side-effect patterns; and the remaining backend engineering specifications. Verify PHP 8.2 and MySQL compatibility on the intended shared host before implementation depends on them.
+
+The separate product survey remains paused at Q21. These engineering decisions do not advance that survey.
+
