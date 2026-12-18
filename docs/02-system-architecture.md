@@ -151,3 +151,41 @@ Only the backend language and framework lineage/ownership/scope have been decide
 - Whether specialized capabilities should run in-process or as separate services.
 
 These decisions should be evaluated against Interexa's functional requirements, operating constraints, security, maintainability, and long-term ownership.
+
+
+## Confirmed frontend direction — 2026-12-18
+
+The frontend technology discussion established the following user-selected architecture:
+
+### Platform and rendering architecture
+
+- **Platform strategy: progressive multi-platform.** Begin with a responsive web application, progress toward an installable PWA, and expand into native Android/iOS experiences when justified. The shared backend and product logic should remain consistent, while interfaces may be platform-specific.
+- **Rendering strategy: modular hybrid.** Use server rendering where it benefits public and search-indexable pages, and independently managed client-side modules for interactive application experiences. Do not force the entire platform into one SPA or require every page to use the same rendering mode.
+
+### Core frontend technology
+
+- **UI library: React.**
+- **Application tooling and routing: React Router + Vite.**
+- **Primary language: TypeScript.**
+- **Styling: hybrid.** Tailwind CSS, CSS Modules, and native CSS may be combined according to the component's needs.
+- **Component architecture: shared + modular.** A shared design system provides common components and design standards; individual modules own their specialized components.
+
+### State management
+
+**Hybrid state management** is selected. Separate component-local state, shared application state, server/API state, persistent preferences, and real-time state according to responsibility. React Hooks, a lightweight shared store, a server-state/query tool, browser storage, and dedicated real-time state are candidate implementation mechanisms. Specific supporting libraries (including Zustand and TanStack Query) are proposals, not yet individually approved selections.
+
+### API communication
+
+**Hybrid API architecture** is selected. REST is appropriate for ordinary request/response operations; WebSocket is appropriate for real-time messaging, notifications, and live collaboration; other specialized protocols may be introduced only where a concrete requirement justifies them. This decision does not select a specific REST schema, API versioning policy, WebSocket implementation, or additional protocol.
+
+### Architectural implications
+
+1. Keep the React frontend and PHP-based Interexa Framework independently deployable/buildable where practical, integrated through explicit API contracts.
+2. Keep public/search-indexable content and highly interactive experiences free to use different rendering strategies.
+3. Define shared design tokens and accessibility/interaction standards for all modules.
+4. Keep module-specific UI and state concerns inside their owning modules unless a capability is genuinely cross-cutting.
+5. Do not place secrets, authoritative permissions, wallet balances, or consequential business rules in trusted client state; enforce these in the backend.
+6. Treat PWA and native application capabilities as progressive platform expansions, not as reasons to duplicate domain logic.
+7. Confirm server-rendering delivery mechanics, deployment boundaries, API contracts, and exact supporting libraries during detailed frontend engineering.
+
+These choices establish the frontend foundation. They do not yet constitute a complete frontend implementation specification or production-readiness approval.
