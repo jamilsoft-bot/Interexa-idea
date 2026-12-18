@@ -112,3 +112,10 @@ Initial infrastructure decisions have been recorded:
 - **Testing:** manual testing initially.
 
 The initial deployment must remain workable on shared hosting without assuming Redis, persistent workers, custom daemons, or WebSocket support. Detailed implementation specifications remain open. See [System Architecture Principles](docs/02-system-architecture.md) and [Open Decisions and Development Roadmap](docs/08-open-decisions-and-roadmap.md).
+
+### Backend engineering decisions
+
+The detailed backend specification has confirmed PHP 8.2; MySQL (minimum version pending shared-hosting compatibility checks); MySQLi for inherited JamilX components using `$Jx_db` and PDO for new Interexa upgrades; one primary database with module-owned tables; a PHP migration runner with version-controlled SQL migrations; transactions for related database changes; an independent Interexa naming standard with module-specific table prefixes; and hybrid identifiers (internal auto-increment IDs plus public UUID/ULID identifiers).
+
+These are architectural decisions, not evidence that hosting compatibility or implementation has already been verified. The exact MySQL minimum version, public identifier format, and detailed schema conventions remain open.
+
