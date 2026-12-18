@@ -78,3 +78,19 @@ See [System Architecture Principles](docs/02-system-architecture.md) and [Open D
 This repository is the foundational research and product-specification repository. Survey decisions are progressively incorporated into these documents. Unanswered questions, proposed designs, assumptions, and confirmed decisions must remain distinguishable.
 
 **Survey continuation:** Question 21 is pending. The survey is paused; resume at Q21 only when the user explicitly requests it.
+
+
+## Frontend foundation status
+
+The frontend foundation has been selected:
+
+- Progressive multi-platform: responsive web first, then PWA and native applications as justified.
+- Modular hybrid rendering.
+- React + React Router + Vite.
+- TypeScript.
+- Hybrid styling: Tailwind CSS, CSS Modules, and native CSS.
+- Shared design system with module-owned components.
+- Hybrid state management.
+- Hybrid API communication: REST, WebSocket, and justified specialized protocols.
+
+Detailed frontend engineering decisions remain open. See [System Architecture Principles](docs/02-system-architecture.md) and [Open Decisions and Roadmap](docs/08-open-decisions-and-roadmap.md).
