@@ -325,3 +325,22 @@ The separate infrastructure discussion established these user-selected decisions
 Shared-hosting compatibility is an explicit initial constraint. Redis, persistent queue workers, dedicated brokers, custom daemons, and WebSocket processes must not be mandatory for initial operation. Detailed versions, service implementations, backup retention/restoration, security policies, and testing procedures remain open.
 
 This infrastructure discussion is separate from the product development survey. The product survey remains paused at **Q21**, which has been presented but not answered. Do not advance or alter the product survey position as a result of these infrastructure decisions.
+
+## Backend engineering specification checkpoint — 2026-12-18
+
+The separate detailed backend engineering discussion has confirmed:
+
+1. Minimum PHP version: **PHP 8.2**.
+2. Database engine: **MySQL**; minimum version remains open pending shared-hosting compatibility checks.
+3. Database access: **both MySQLi and PDO**. Retain MySQLi for inherited JamilX components using `$Jx_db`; use PDO for new Interexa upgrades.
+4. Database organization: **one primary database with logically separated, module-owned tables**.
+5. Schema management: **PHP migration runner with version-controlled SQL migrations**.
+6. Transactions: **use transactions for operations involving multiple related database changes**, with appropriate exceptions for external side effects.
+7. Naming: **independent Interexa database naming standard**.
+8. Table prefixes: **module-specific prefixes**.
+9. Identifiers: **hybrid internal auto-increment IDs plus public UUID/ULID identifiers**.
+
+The exact minimum MySQL version, detailed naming grammar, UUID-versus-ULID public identifier choice, and further migration/transaction implementation rules remain open. Hosting compatibility must be checked before implementation relies on a specific MySQL release.
+
+This engineering discussion is separate from the product development survey. The product survey remains paused at **Q21**, which has been presented but not answered. These backend decisions do not advance or alter that survey position.
+
