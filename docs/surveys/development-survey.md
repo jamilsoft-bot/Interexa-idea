@@ -367,3 +367,9 @@ Open implementation details include minimum MySQL version, naming grammar, migra
 
 This backend engineering discussion is separate from the product development survey. The product survey remains paused at Q21; these decisions do not advance or alter that survey position.
 
+## Backend engineering specification — database backup strategy
+
+**Selected: A — Manual backups.** An authorized administrator initiates database backups when needed. Scheduled automatic backups, point-in-time recovery, off-site replication, and automated restoration testing were not selected. The backup procedure, authorized operators, storage location, retention, and restoration verification remain open implementation details.
+
+This decision belongs to the separate backend engineering specification. It does not advance or alter the product development survey checkpoint at Q21.
+
