@@ -23,14 +23,14 @@ The survey is paused after Q20. Q21 has been presented but remains unanswered. N
 
 The user established the following decisions during the separate technology-stack discussion:
 
-1. **Backend language: PHP.**
+1. **Backend language/runtime: PHP 8+.**
 2. **Framework origin: JamilX fork.** Interexa will fork JamilX as the starting point for its backend framework.
 3. **Ownership and independence:** the fork becomes an independently maintained, Interexa-owned codebase. It will not automatically receive upstream JamilX updates.
 4. **Framework identity:** transition gradually from inherited JamilX naming and internal structures to the name **Interexa Framework**.
 5. **Framework scope:** exclusively for Interexa. It is not intended to remain a general-purpose framework or support unrelated applications.
 6. **Maintenance responsibility:** Interexa owns framework evolution, security maintenance, compatibility decisions, versioning, documentation, and releases.
 
-These decisions do **not** settle the PHP version, framework internals, frontend stack, database, API architecture, specialized service technologies, or deployment topology. Selective future reuse of upstream JamilX code is not assumed and would require an explicit decision.
+PHP 8+ is confirmed as the runtime baseline. The minimum supported PHP 8.x release and runtime compatibility matrix remain open. The decisions do **not** settle framework internals, frontend stack, database, API architecture, specialized service technologies, or deployment topology. Selective future reuse of upstream JamilX code is not assumed and would require an explicit decision.
 
 ## Known open product decisions
 
@@ -71,7 +71,7 @@ These decisions do **not** settle the PHP version, framework internals, frontend
 - Model strategy, confidence calibration, evaluation, and human review.
 
 ### Platform architecture
-- PHP version and supported runtime matrix.
+- Minimum supported PHP 8.x release and supported runtime matrix.
 - Framework internals: bootstrap, routing, module loading, configuration, dependency management, database abstraction, security primitives, error handling, logging, testing, and release strategy.
 - Frontend language, framework, rendering strategy, and client architecture.
 - API style, versioning, and internal/external interface conventions.
