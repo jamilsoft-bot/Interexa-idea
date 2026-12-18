@@ -188,3 +188,37 @@ The above are confirmed architectural choices. Supporting libraries mentioned du
 - Frontend testing strategy, performance budgets, observability, build pipeline, deployment, and release strategy.
 
 The frontend foundation is considered sufficiently established to proceed to detailed engineering decisions. It does not mean frontend implementation is complete or production-ready.
+
+
+## Infrastructure foundation checkpoint — 2026-12-18
+
+**Status: initial infrastructure direction selected; detailed engineering specifications remain open.**
+
+The user selected the following initial infrastructure direction:
+
+1. **Primary database: A — MySQL / MariaDB.** Specific engine and minimum version remain open.
+2. **Cache and performance: D — Hybrid.** Redis complements the relational database; authoritative durable records remain in MySQL/MariaDB.
+3. **Search and semantic retrieval: D — Hybrid.** Database-native/structured search plus dedicated search infrastructure when justified. Specific search and vector technologies remain open.
+4. **Background jobs and queues: D — Hybrid.** Database/Redis-backed queues initially as hosting permits; dedicated broker only when justified.
+5. **File and media storage: A — Local server storage for now.** Preserve an abstraction for possible future object storage.
+6. **Real-time infrastructure: D first, A when necessary.** HTTP polling initially; independent native PHP WebSocket process only when necessary and supported by hosting.
+7. **Security and identity: C — Hybrid.** Native Interexa identity/security with optional external identity-provider integrations.
+8. **Hosting and deployment: A — Shared hosting.** Initial architecture must work within shared-hosting constraints.
+9. **Monitoring, backups and disaster recovery: A — Basic.** Application error logs and basic database backups with manual management.
+10. **Testing and quality assurance: A — Manual testing.** Manual workflow, permissions, error-condition, and data-integrity checks initially.
+
+### Consequences and constraints
+
+- Do not make Redis, persistent workers, dedicated brokers, custom daemons, object storage, or WebSocket processes mandatory for initial shared-hosting deployment.
+- Build graceful alternatives where shared-hosting capabilities are absent.
+- MySQL/MariaDB remains the durable source of truth; Redis is supplementary.
+- Keep file storage replaceable behind an abstraction.
+- Keep native authentication and authorization separate and enforce access rules server-side.
+- The selected basic backup and manual testing scopes are the user's decisions; more advanced alternatives remain future possibilities, not current requirements.
+
+### Open engineering specifications
+
+Database engine/version and migrations; Redis deployment and cache policy; dedicated search/vector stack; queue implementation and reliability semantics; file storage abstraction and backup coverage; polling contracts and WebSocket implementation; identity/session/authorization details; actual shared-hosting capabilities; backup retention and restoration procedure; manual test records and release criteria.
+
+The infrastructure foundation is recorded as selected, but this is not a production-readiness approval. The product development survey remains paused at Q21; infrastructure decisions do not answer or advance that survey.
+
