@@ -4,8 +4,9 @@ This document prevents unresolved matters from being mistaken for established re
 
 ## Current survey position
 
-- Q6–Q12 have recorded decisions.
-- Q13, Intern interaction breadth, is pending.
+- Q6–Q13 have recorded decisions.
+- Q13 selected the combined social, economic, and productive interaction scope (A+B+C); custom interaction types from option D were not selected.
+- Q14, Intern interaction initiation and participation, is pending.
 - Continue one major question at a time.
 
 ## Known open product decisions
@@ -13,7 +14,7 @@ This document prevents unresolved matters from being mistaken for established re
 ### Interns and publishing
 - Exact meaning of the “project, course (entities only)” format note.
 - Detailed Intern editing, deletion, archiving, expiry, versioning, and moderation lifecycle.
-- Interaction types, contribution workflows, and custom interaction governance.
+- Detailed interaction mechanics, contribution workflows, initiation permissions, and participation eligibility.
 - Whether Interns can be reshared, quoted, embedded, or collaboratively authored.
 - Detailed audience options, defaults, and per-format restrictions.
 - How authors may revise audience boundaries after publication.
