@@ -2,10 +2,10 @@
 
 **Status:** In progress  
 **Checkpoint baseline:** 2026-11-30  
-**Continuation updated:** 2026-12-01  
-**Current position:** Question 13 pending
+**Continuation updated:** 2026-12-18  
+**Current position:** Question 14
 
-This document consolidates the original survey checkpoint and the decisions made during its continuation. It is the working record for the product discovery and architecture survey.
+This document consolidates the original survey checkpoint and the decisions made during its continuation. It is the working record for product discovery and architecture.
 
 ## Survey operating rules
 
@@ -38,7 +38,7 @@ Interexa is an interest-driven intelligent discovery and connection system, not 
 
 The system asks: given what a user is interested in and trying to achieve, what relevant things exist, what constraints apply, what capabilities are missing, and what useful actions/connections can help the user progress?
 
-## Baseline decisions carried forward from the 2026-11-30 checkpoint
+## Baseline decisions
 
 ### Actionable-interest understanding
 Connect interests to intentions, goals, capabilities, capability gaps, pathways, actions, outcomes, feedback, and recalibration.
@@ -92,14 +92,12 @@ Direction: adaptive agentic ecosystem. Search, compare, learn, recommend, save, 
 ### Q6 — What is an Interest?
 **Selected: C — Hybrid.**
 
-Interests are human-readable at the surface and internally represented as structured semantic entities with relationships, ontology, evidence, and context. Example: “Python” is readable to a user while internally connecting to categories, domains, concepts, capabilities, goals, and opportunities.
+Interests are human-readable at the surface and internally represented as structured semantic entities with relationships, ontology, evidence, and context.
 
 ### Q7 — How should the Interest Graph be organized?
 **Selected: C — Hybrid hierarchy + semantic graph.**
 
 Taxonomy organizes concepts into broad categories/subcategories. The semantic graph adds typed relationships across categories. A concept may have a primary category and many cross-domain relationships.
-
-Example: Technology → Programming → Python; Python enables Data Science, is used for Automation, relates to SQL, and may be a prerequisite for Machine Learning.
 
 ### Q8 — Who controls the Interest Ontology?
 **Selected: D — Hybrid intelligent governance.**
@@ -122,7 +120,6 @@ Formats mentioned: text, video, live streaming, image, audio, project, course (t
 
 #### Three-wallet system
 All three wallet types are shareable/transferrable between eligible users/entities:
-
 1. **Money:** can be deposited and withdrawn.
 2. **Gifts:** circulate within Interexa; cannot be withdrawn as money.
 3. **Tokens:** can be converted to cash.
@@ -139,62 +136,44 @@ Content/entity architecture represents what exists in Interexa. Interns represen
 
 Each Intern is an independent, identifiable content object with its own author, interactions, and lifecycle. It can associate with multiple existing entities, interests, projects, communities, opportunities, and other objects.
 
-Example:
-
-```
-Intern #1024
-├── Author: User A
-├── Associated Entities: Project X, Community Y, Organization Z
-├── Interest Connections: Software Development, AI
-├── Interactions: Reactions, Rewards, Resources, Opportunities
-└── Distribution: Interest Feed, Community Feed, User Discovery
-```
-
-Permanent identifiers and traceable histories are recommended implications, not yet separately confirmed requirements.
-
 ### Q11 — How should Intern distribution work?
 **Selected: D — Fully intelligent distribution.**
 
-Interexa dynamically determines the best distribution for each Intern and each user/entity. The same Intern may be distributed differently to a beginner, experienced developer, recruiting company, lecturer, or entrepreneurship-interested person.
-
-Potential signals include topic interests, goals, capabilities, connection graph, community membership, location/context, quality/trust, freshness, engagement quality, and Intern purpose.
+Interexa dynamically determines the best distribution for each Intern and each user/entity. Potential signals include topic interests, goals, capabilities, connection graph, community membership, location/context, quality/trust, freshness, engagement quality, and Intern purpose.
 
 #### Directional connection counts
 The feed/relationship model should express:
 - **Interested in you:** users/entities interested in or connected to this user.
 - **You're interested in:** users/entities this user is interested in or connected to.
 
-Illustrative counts: 100 interested in the user; the user is interested in 200. Compact labels “Connected by” and “Connected to” are alternatives, not finalized terms. These counts are distinct from semantic topic interests.
+These are relationship counts, not counts of semantic topic interests. Final labels and relationship semantics remain open.
 
 ### Q12 — Should authors control Intern distribution?
 **Selected: C + D combined.**
 
-Authors define audience/privacy boundaries, while Interexa intelligently recommends suitable audiences and optimizes distribution within those boundaries.
+Authors define audience/privacy boundaries, while Interexa intelligently recommends suitable audiences and optimizes distribution only within those approved boundaries.
 
-Audience options discussed:
-- Public.
-- Connections.
-- Communities.
-- Selected users/entities.
-- Private (author only).
-
-The algorithm must never exceed the author's approved audience and privacy boundaries.
+Audience options discussed: Public, Connections, Communities, Selected users/entities, and Private (author only). The algorithm must never exceed the author's approved audience and privacy boundaries.
 
 ### Q13 — How should people interact with Interns?
-**Status: PENDING — no selection recorded.**
+**Selected: Everything in A, B and C combined.**
 
-Options presented:
-- A. Basic social interactions: reactions, comments, shares, reposts, bookmarks.
-- B. Social + economic interactions: A plus gifts, monetary rewards, tokens.
-- C. Social + productive interactions: A plus opportunities, resources, mentorship, collaboration, project participation.
-- D. Fully expressive interactions: all of the above plus custom interaction types users/entities can initiate based on an Intern's purpose.
-- E. Other.
+The confirmed interaction scope includes:
 
-The user has not yet answered this question. Do not infer a selection.
+- **Social:** reactions, comments, shares, reposts, bookmarks.
+- **Economic:** gifts, monetary rewards, tokens.
+- **Productive:** opportunities, resources, mentorship, collaboration, project participation.
+
+The user selected the combined scope of A, B and C. Option D's additional provision for custom interaction types was not selected. This does not prevent later consideration of specific additional interaction types through a separate decision.
+
+### Q14 — Intern interaction initiation and participation
+**Status: PENDING.**
+
+The next question will establish who may initiate interactions and contributions, and whether participation is limited to the Intern's author, its audience, or other eligible users/entities.
 
 ## Next survey areas
 
-After Q13, continue one major question at a time. Areas to establish include:
+Continue one major question at a time. Areas to establish include:
 - Intern interaction mechanics and contribution lifecycle.
 - Interest Graph and taxonomy details.
 - Goal/capability relationships.
@@ -214,9 +193,19 @@ After Q13, continue one major question at a time. Areas to establish include:
 - Security, testing, deployment, scaling.
 - Monetization and public launch/maturation.
 
+## Documentation governance
+
+For every future decision:
+- Record the question and exact selected answer.
+- Separate confirmed decisions from assistant recommendations.
+- Mark assumptions explicitly.
+- Keep unresolved details in this document.
+- Update affected domain documents when a decision changes.
+- Preserve history through Git commits rather than silently overwriting the survey's decision history.
+
 ## Change log
 
+- 2026-12-18: Recorded Q13: combined social, economic, and productive interactions (A+B+C). Custom interaction types from D were not selected. Advanced survey position to Q14.
 - 2026-12-05: Updated Interexa's positioning: it is a Jamilsoft Technologies platform/product, not an independent platform or ecosystem. Clarified the relationship to Jamilsoft Studio and JamilX.
-
 - 2026-11-30: Initial checkpoint established foundational product direction and intelligence/ranking/autonomy concepts.
 - 2026-12-01: Recorded Q6–Q12 decisions, Intern publishing requirements, three-wallet requirement, directional connection-count concept, and Q13 as pending.
