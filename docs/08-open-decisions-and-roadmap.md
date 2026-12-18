@@ -153,3 +153,38 @@ For every future decision:
 - Keep unresolved details in this document.
 - Update affected domain documents when a decision changes.
 - Preserve history through Git commits rather than silently overwriting the survey's decision history.
+
+
+## Frontend foundation checkpoint — 2026-12-18
+
+**Status: foundational frontend architecture selected; detailed frontend engineering specification remains open.**
+
+The user selected the following:
+
+1. **Platform architecture: D — Progressive multi-platform.** Start with a responsive web application, progress toward an installable PWA, and expand into native Android/iOS applications when justified.
+2. **Rendering architecture: D — Modular hybrid.** Use server rendering where suitable, especially for public/search-indexable pages, and client-side frontend modules for interactive experiences.
+3. **UI library: B — React.**
+4. **React application tooling: C — React Router + Vite.**
+5. **Primary language: B — TypeScript.**
+6. **Styling: D — Hybrid styling.** Combine Tailwind CSS, CSS Modules, and native CSS as appropriate.
+7. **Component architecture: C — Shared + modular.** Maintain a shared design system alongside module-owned specialized components.
+8. **State management: D — Hybrid state management.** Separate local component, shared application, server/API, persistent preference, and real-time state.
+9. **API communication: D — Hybrid API architecture.** Use REST for ordinary operations, WebSocket for real-time experiences, and other specialized protocols only when justified.
+
+The above are confirmed architectural choices. Supporting libraries mentioned during discussion—such as Zustand and TanStack Query—are candidates, not separately approved decisions.
+
+### Remaining frontend engineering decisions
+
+- Exact server-rendering implementation and how it integrates with the PHP backend and Vite build/deployment pipeline.
+- Minimum browser support and progressive-enhancement policy.
+- PWA manifest, service worker, offline scope, caching, update strategy, and installation experience.
+- Native Android/iOS strategy, timing, and whether to share UI code or only domain/API contracts.
+- Design system specification, design tokens, typography, iconography, accessibility standards, and visual governance.
+- Exact component-library policy and module boundaries.
+- Selection of state-management and server-state libraries.
+- REST conventions, API schema/contract generation, validation, error handling, authentication transport, and versioning.
+- WebSocket protocol, client lifecycle, reconnection, presence, event contracts, and security.
+- Forms, validation, internationalization/localization, file uploads, media handling, and notifications.
+- Frontend testing strategy, performance budgets, observability, build pipeline, deployment, and release strategy.
+
+The frontend foundation is considered sufficiently established to proceed to detailed engineering decisions. It does not mean frontend implementation is complete or production-ready.
