@@ -141,12 +141,12 @@ Only the backend language and framework lineage/ownership/scope have been decide
 - Framework internal architecture, routing conventions, module loading, dependency management, and testing strategy.
 - Frontend language, framework, rendering strategy, and client architecture.
 - API style and versioning.
-- Primary database and any graph-oriented data store.
-- Cache, search, vector retrieval, object/file storage, queues, and event infrastructure.
-- Real-time transport and background processing.
-- Authentication, authorization, identity federation, and session strategy.
+- Specific MySQL/MariaDB engine/version, schema conventions, and migration policy.
+- Dedicated search engine, semantic/vector retrieval technology, and indexing strategy.
+- Exact cache, queue, file-storage, polling, and optional WebSocket implementation details.
+- Detailed identity, authorization, session, and external-provider policies.
 - AI/model stack and model-serving architecture.
-- Hosting, deployment topology, scaling, backup, disaster recovery, and observability.
+- Shared-hosting provider capabilities, deployment procedure, backup retention/restoration, and expanded observability.
 - Exact integration contracts with Jamilsoft products and services.
 - Whether specialized capabilities should run in-process or as separate services.
 
@@ -189,3 +189,51 @@ The frontend technology discussion established the following user-selected archi
 7. Confirm server-rendering delivery mechanics, deployment boundaries, API contracts, and exact supporting libraries during detailed frontend engineering.
 
 These choices establish the frontend foundation. They do not yet constitute a complete frontend implementation specification or production-readiness approval.
+
+
+## Confirmed infrastructure direction — 2026-12-18
+
+The infrastructure discussion established the following user-selected initial direction. These choices describe the intended architecture and deployment constraints; they do not imply that every supporting service has already been implemented or is available on the initial host.
+
+| Area | Confirmed direction | Implementation boundary |
+|---|---|---|
+| Primary database | **A — MySQL / MariaDB** | The specific engine and minimum version remain open. |
+| Cache and performance | **D — Hybrid** | Redis may provide caching and suitable in-memory data structures; MySQL/MariaDB remains the durable record store. Introduce Redis when the hosting environment supports it and actual requirements justify it. |
+| Search and semantic retrieval | **D — Hybrid** | Use database queries/native search for structured and ordinary search; add dedicated search/retrieval infrastructure when required. The search engine and vector technology remain open. |
+| Background jobs and queues | **D — Hybrid** | Use database- or Redis-backed queues initially as hosting permits; introduce a dedicated broker only when justified. Queue implementation remains open. |
+| File and media storage | **A — Local server storage for now** | Keep storage behind an abstraction so object storage can be introduced later. Protect uploads, validate files, and keep metadata in the database. |
+| Real-time infrastructure | **D first, A when necessary** | Start with HTTP polling. Implement an independent native PHP WebSocket process only when polling is insufficient and hosting permits persistent processes. |
+| Security and identity | **C — Hybrid** | Native Interexa identity and security, with optional external identity-provider integrations. Authentication and authorization remain distinct responsibilities. |
+| Hosting and deployment | **A — Shared hosting** | Design around shared-hosting constraints; do not make Redis, persistent workers, custom daemons, or WebSocket processes mandatory for initial operation. |
+| Monitoring, backups and disaster recovery | **A — Basic** | Initial scope is application error logs and basic database backups with manual management. |
+| Testing and quality assurance | **A — Manual testing** | Initial scope is manual workflow, permissions, error-condition, and data-integrity testing. |
+
+### Hosting and graceful-degradation requirements
+
+The initial deployment target is shared hosting. The application must therefore distinguish core capabilities from optional infrastructure services. Where Redis, cron, persistent workers, custom server configuration, or long-running WebSocket processes are unavailable, the application must retain a workable baseline using supported PHP, MySQL/MariaDB, local storage, and HTTP requests.
+
+Do not assume that shared hosting provides a Redis service, reliable scheduled execution, persistent CLI workers, or WebSocket process support. Verify actual hosting capabilities before depending on them.
+
+### Data and security safeguards
+
+- MySQL/MariaDB is the durable source of truth for authoritative application records.
+- Redis, if introduced, is supplementary; cache loss must not destroy authoritative records.
+- Store uploaded files outside executable application paths where possible; generate storage names, validate file type and size, enforce access controls, and store file metadata in the database.
+- Keep authentication separate from authorization. Enforce permissions, privacy, wallet rules, and consequential actions on the server.
+- Preserve auditability for consequential operations, especially identity, permissions, and wallet transactions.
+- Basic backup selection does not remove the need to define a workable restoration procedure before production data is entrusted to the platform.
+
+### Decisions still open
+
+- MySQL versus MariaDB, minimum database version, schema conventions, and migration policy.
+- Redis availability, deployment, key/TTL conventions, and cache invalidation.
+- Dedicated search engine, indexing strategy, semantic/vector retrieval technology, and synchronization.
+- Queue implementation, worker execution model, retry policy, idempotency, scheduling, and failure handling.
+- File storage abstraction details, upload limits, retention, backup coverage, and eventual object-storage migration.
+- Polling intervals and event/update contracts; WebSocket protocol, authentication, deployment, and process supervision if later required.
+- Native identity model, account recovery, session policy, authorization model, external identity providers, and security controls.
+- Actual shared-hosting provider capabilities, PHP/database versions, deployment process, and resource limits.
+- Backup frequency, retention, off-server copies, restoration testing, and expanded monitoring.
+- Manual test procedures, test records, release criteria, and any later adoption of automated/security/performance testing.
+
+These are open engineering specifications, not additional user selections. The assistant's earlier recommendations for more advanced backup and testing approaches were not selected; the confirmed initial choices remain **A — Basic monitoring/backups** and **A — Manual testing**.
