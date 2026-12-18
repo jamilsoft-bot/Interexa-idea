@@ -10,11 +10,27 @@ This document prevents unresolved matters from being mistaken for established re
 - Q15 selected adaptive contribution structure (D): Interexa chooses an appropriate level of structure based on Intern purpose; informal interactions remain informal while suitable projects/collaborations can use structured workflows.
 - Q16 selected joint agreement (C): authors and contributors jointly agree on contribution structure and changes; Interexa may facilitate.
 - Q17 selected author decision authority (A): when participants disagree about contribution requirements, deadlines, or changes, the Intern author has final decision-making authority over the contribution structure.
-- Q18 selected conditional withdrawal (B): contributors may withdraw, but existing commitments must first be resolved.\n- Q19 selected contributor takeover of an abandoned Intern, subject to a required vote (B).\n- Q20 selected all contributors as eligible voters, regardless of current activity (A). The qualifying-contributor definition, quorum, threshold, timing, and scope of transferred authority remain open.\n- Survey status: paused. Q21 has been presented but not answered; resume there when the user returns to the survey.
+- Q18 selected conditional withdrawal (B): contributors may withdraw, but existing commitments must first be resolved.
+- Q19 selected contributor takeover of an abandoned Intern, subject to a required vote (B).
+- Q20 selected all contributors as eligible voters, regardless of current activity (A). The qualifying-contributor definition, quorum, threshold, timing, and scope of transferred authority remain open.
+- Survey status: paused. Q21 has been presented but not answered; resume there when the user returns to the survey.
 
 ## Survey checkpoint — 2026-12-18
 
 The survey is paused after Q20. Q21 has been presented but remains unanswered. No Q21 option is selected. Resume from Q21 when explicitly requested.
+
+## Confirmed technology direction — 2026-12-18
+
+The user established the following decisions during the separate technology-stack discussion:
+
+1. **Backend language: PHP.**
+2. **Framework origin: JamilX fork.** Interexa will fork JamilX as the starting point for its backend framework.
+3. **Ownership and independence:** the fork becomes an independently maintained, Interexa-owned codebase. It will not automatically receive upstream JamilX updates.
+4. **Framework identity:** transition gradually from inherited JamilX naming and internal structures to the name **Interexa Framework**.
+5. **Framework scope:** exclusively for Interexa. It is not intended to remain a general-purpose framework or support unrelated applications.
+6. **Maintenance responsibility:** Interexa owns framework evolution, security maintenance, compatibility decisions, versioning, documentation, and releases.
+
+These decisions do **not** settle the PHP version, framework internals, frontend stack, database, API architecture, specialized service technologies, or deployment topology. Selective future reuse of upstream JamilX code is not assumed and would require an explicit decision.
 
 ## Known open product decisions
 
@@ -23,7 +39,11 @@ The survey is paused after Q20. Q21 has been presented but remains unanswered. N
 - Detailed Intern editing, deletion, archiving, expiry, versioning, and moderation lifecycle.
 - Detailed interaction mechanics, contribution workflows, invitation/acceptance rules, progress tracking, initiation permissions, and participation eligibility.
 - Triggers and templates for structured contributions; milestones, deliverables, progress tracking, and completion criteria.
-- Boundaries of author decision authority, dispute handling, and platform-level protections.\n- How existing commitments are identified and resolved before contributor withdrawal, including deliverables, handover, deadlines, and renegotiation.\n- How author inactivity/abandonment is established and challenged.\n- Precise definition of a qualifying contributor for voting (all contributors are eligible regardless of current activity).\n- Quorum, threshold, abstentions/ties, voting period, notification, and authority transfer when contributors seek control of an abandoned Intern.
+- Boundaries of author decision authority, dispute handling, and platform-level protections.
+- How existing commitments are identified and resolved before contributor withdrawal, including deliverables, handover, deadlines, and renegotiation.
+- How author inactivity/abandonment is established and challenged.
+- Precise definition of a qualifying contributor for voting (all contributors are eligible regardless of current activity).
+- Quorum, threshold, abstentions/ties, voting period, notification, and authority transfer when contributors seek control of an abandoned Intern.
 - How contribution agreements and changes are recorded and communicated.
 - How disagreements are escalated or reviewed where appropriate.
 - Whether Interns can be reshared, quoted, embedded, or collaboratively authored.
@@ -51,12 +71,19 @@ The survey is paused after Q20. Q21 has been presented but remains unanswered. N
 - Model strategy, confidence calibration, evaluation, and human review.
 
 ### Platform architecture
-- Programming languages, frameworks, databases, storage, search, queues/events, hosting, and deployment.
-- Exact JamilX API/service boundaries and whether/how Interexa will consume Jamilsoft shared services.
-- Product-to-product integration contracts and portfolio-wide identity, billing, notification, and data-sharing boundaries.
-- Authentication, authorization, multi-tenant/entity permissions.
-- External data sources and integration policy.
-- Observability, backup, disaster recovery, and scaling model.
+- PHP version and supported runtime matrix.
+- Framework internals: bootstrap, routing, module loading, configuration, dependency management, database abstraction, security primitives, error handling, logging, testing, and release strategy.
+- Frontend language, framework, rendering strategy, and client architecture.
+- API style, versioning, and internal/external interface conventions.
+- Primary database, graph data strategy, and schema/migration approach.
+- Cache, search, vector retrieval, object/file storage, queues, and event infrastructure.
+- Real-time transport and background processing.
+- Authentication, authorization, sessions, and identity federation.
+- AI/model stack, model serving, orchestration, and evaluation.
+- Hosting, deployment topology, scaling, backup, disaster recovery, and observability.
+- Exact integration contracts with Jamilsoft products and services.
+- Whether specialized capabilities should run in-process or as separate services.
+- Selective reuse or porting of upstream JamilX code, if ever considered; no automatic synchronization is intended.
 
 ### Trust and governance
 - Ranking formulas and weights.
