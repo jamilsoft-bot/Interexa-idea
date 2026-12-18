@@ -286,3 +286,22 @@ For every future decision:
 - 2026-12-05: Updated Interexa's positioning: it is a Jamilsoft Technologies platform/product, not an independent platform or ecosystem. Clarified the relationship to Jamilsoft Studio and JamilX.
 - 2026-11-30: Initial checkpoint established foundational product direction and intelligence/ranking/autonomy concepts.
 - 2026-12-01: Recorded Q6–Q12 decisions, Intern publishing requirements, three-wallet requirement, directional connection-count concept, and Q13 as pending.
+
+
+## Frontend technology discussion checkpoint — 2026-12-18
+
+The separate frontend technology discussion has established these decisions:
+
+- Platform: **D — Progressive multi-platform** (responsive web first, then PWA and native Android/iOS when justified).
+- Rendering: **D — Modular hybrid** (server rendering where suitable and client-side modules for interactive experiences).
+- UI library: **B — React**.
+- Application tooling: **C — React Router + Vite**.
+- Language: **B — TypeScript**.
+- Styling: **D — Hybrid** (Tailwind CSS, CSS Modules, and native CSS).
+- Component architecture: **C — Shared + modular** (shared design system plus module-owned specialized components).
+- State management: **D — Hybrid state management** (local, shared, server/API, persistent preference, and real-time state separated by responsibility).
+- API communication: **D — Hybrid API architecture** (REST for ordinary operations, WebSocket for real-time experiences, and other specialized protocols where justified).
+
+Supporting libraries suggested during discussion, including Zustand and TanStack Query, remain candidates rather than individually confirmed choices.
+
+This frontend foundation discussion is recorded separately from the product development survey. The product survey remains paused at **Q21**, which has been presented but not answered. Do not advance or alter the product survey position as a result of these frontend decisions.
