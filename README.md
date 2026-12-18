@@ -37,9 +37,9 @@ The confirmed direction is:
 - Evolve the fork specifically and exclusively for Interexa; it is not intended to remain a general-purpose framework or support unrelated applications.
 - Maintain independent development, architecture, versioning, documentation, security maintenance, and releases.
 - Do not automatically consume upstream JamilX updates. Any reuse of upstream code in the future would require an explicit decision and review; it is not part of the current update model.
-- PHP is the selected backend language.
+- PHP 8+ is the selected backend runtime baseline.
 
-The framework is distinct from the Interexa platform: it provides the technical foundation on which Interexa's backend and domain modules are built. The precise framework internals, PHP version, module boundaries, database, frontend stack, and supporting infrastructure remain open unless separately decided.
+The framework is distinct from the Interexa platform: it provides the technical foundation on which Interexa's backend and domain modules are built. The framework targets **PHP 8 or later (PHP 8+)**. The precise minimum PHP 8.x release, supported runtime matrix, framework internals, module boundaries, database, frontend stack, and supporting infrastructure remain open unless separately decided.
 
 ## Development direction
 
