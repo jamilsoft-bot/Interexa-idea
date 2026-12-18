@@ -3,7 +3,7 @@
 **Status:** In progress  
 **Checkpoint baseline:** 2026-11-30  
 **Continuation updated:** 2026-12-18  
-**Current position:** Question 17
+**Current position:** Question 18
 
 This document consolidates the original survey checkpoint and the decisions made during its continuation. It is the working record for product discovery and architecture.
 
@@ -159,7 +159,6 @@ Audience options discussed: Public, Connections, Communities, Selected users/ent
 **Selected: Everything in A, B and C combined.**
 
 The confirmed interaction scope includes:
-
 - **Social:** reactions, comments, shares, reposts, bookmarks.
 - **Economic:** gifts, monetary rewards, tokens.
 - **Productive:** opportunities, resources, mentorship, collaboration, project participation.
@@ -170,6 +169,27 @@ The user selected the combined scope of A, B and C. Option D's additional provis
 **Selected: D — Intelligent participation.**
 
 Interexa identifies potentially useful contributors and may invite relevant people/entities to participate. Users can also independently initiate permitted interactions. Participation remains subject to privacy, audience boundaries, eligibility, and permission rules. Intelligent invitations do not override an author's audience settings or grant otherwise unavailable access.
+
+### Q15 — How should contribution structure adapt to the Intern?
+**Selected: D — Adaptive contribution structure.**
+
+Interexa determines the appropriate contribution structure based on the purpose and nature of the Intern:
+- Simple discussions and responses can remain informal.
+- Projects, collaborations, and other suitable activities can use structured workflows.
+
+Not every interaction should become a formal task or commitment. Exact triggers, workflow templates, milestones, deliverables, progress tracking, and completion criteria remain open.
+
+### Q16 — Who determines the structure of a contribution?
+**Selected: C — Joint agreement.**
+
+Authors and contributors jointly agree on the structure of a contribution and any changes to it. Interexa may facilitate the process, but the structure is based on agreement between the participating parties.
+
+### Q17 — What happens when participants disagree?
+**Selected: A — Author decides.**
+
+When the author and contributors disagree about contribution requirements, deadlines, or changes, the Intern author has final decision-making authority over the contribution structure.
+
+The detailed boundaries of this authority—including participant withdrawal, existing commitments, disputes, and any applicable platform-level protections—remain to be specified. This decision records the selected authority model; it does not by itself define enforcement or override other platform rules.
 
 ## Next survey areas
 
@@ -205,7 +225,9 @@ For every future decision:
 
 ## Change log
 
-- 2026-12-18: Recorded Q16: authors and contributors jointly agree on contribution structure and changes (C). Advanced survey position to Q17.\n- 2026-12-18: Recorded Q15: adaptive contribution structure (D). Interexa selects an appropriate level of structure based on Intern purpose; informal interactions remain informal while suitable projects/collaborations can use structured workflows. Advanced survey position to Q16.
+- 2026-12-18: Recorded Q17: author decides when participants disagree about contribution requirements, deadlines, or changes (A). Advanced survey position to Q18.
+- 2026-12-18: Recorded Q16: authors and contributors jointly agree on contribution structure and changes (C). Advanced survey position to Q17.
+- 2026-12-18: Recorded Q15: adaptive contribution structure (D). Interexa selects an appropriate level of structure based on Intern purpose; informal interactions remain informal while suitable projects/collaborations can use structured workflows. Advanced survey position to Q16.
 - 2026-12-18: Recorded Q14: intelligent participation (D), combining Interexa-discovered contributor invitations with independently initiated permitted interactions under privacy and permission rules. Advanced survey position to Q15.
 - 2026-12-18: Recorded Q13: combined social, economic, and productive interactions (A+B+C). Custom interaction types from D were not selected. Advanced survey position to Q14.
 - 2026-12-05: Updated Interexa's positioning: it is a Jamilsoft Technologies platform/product, not an independent platform or ecosystem. Clarified the relationship to Jamilsoft Studio and JamilX.
