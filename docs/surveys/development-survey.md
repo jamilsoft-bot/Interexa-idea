@@ -1,9 +1,9 @@
 # Interexa — Initial Development Survey
 
-**Status:** In progress  
+**Status:** Paused — checkpoint saved  
 **Checkpoint baseline:** 2026-11-30  
 **Continuation updated:** 2026-12-18  
-**Current position:** Question 21
+**Current position:** Question 21 — not yet answered
 
 This document consolidates the original survey checkpoint and the decisions made during its continuation. It is the working record for product discovery and architecture.
 
@@ -206,6 +206,10 @@ If an author becomes inactive or abandons a collaborative Intern, active contrib
 
 Every contributor is eligible to vote, regardless of whether they are currently active. This establishes contribution history, rather than current activity, as the eligibility basis. The definition of a qualifying contributor and the remaining voting mechanics are still open.
 
+## Survey checkpoint — 2026-12-18
+
+The survey is paused at Q21. Q20 is the latest answered question. Q21 has been presented but has not been answered; do not treat any option as selected. Resume from Q21 when the user explicitly returns to the survey. This checkpoint does not close or cancel the survey.
+
 ## Next survey areas
 
 Continue one major question at a time. Areas to establish include:
@@ -240,6 +244,7 @@ For every future decision:
 
 ## Change log
 
+- 2026-12-18: Saved checkpoint. Survey paused at Q21, which has been presented but not answered.
 - 2026-12-18: Recorded Q20: all contributors are eligible to vote on assuming control of an abandoned Intern, regardless of current activity (A). The qualifying-contributor definition and remaining voting mechanics remain open. Advanced survey position to Q21.\n- 2026-12-18: Recorded Q19: active contributors may collectively assume control of an abandoned Intern, with a vote required (B). Voting rules and transfer-of-authority details remain open. Advanced survey position to Q20.\n- 2026-12-18: Recorded Q18: conditional withdrawal (B). Contributors may withdraw, but existing commitments must first be resolved. Advanced survey position to Q19.\n- 2026-12-18: Recorded Q17: author decides when participants disagree about contribution requirements, deadlines, or changes (A). Advanced survey position to Q18.
 - 2026-12-18: Recorded Q16: authors and contributors jointly agree on contribution structure and changes (C). Advanced survey position to Q17.
 - 2026-12-18: Recorded Q15: adaptive contribution structure (D). Interexa selects an appropriate level of structure based on Intern purpose; informal interactions remain informal while suitable projects/collaborations can use structured workflows. Advanced survey position to Q16.
