@@ -3,7 +3,7 @@
 **Status:** In progress  
 **Checkpoint baseline:** 2026-11-30  
 **Continuation updated:** 2026-12-18  
-**Current position:** Question 20
+**Current position:** Question 21
 
 This document consolidates the original survey checkpoint and the decisions made during its continuation. It is the working record for product discovery and architecture.
 
@@ -201,6 +201,11 @@ A contributor may withdraw from a contribution, but existing commitments must fi
 
 If an author becomes inactive or abandons a collaborative Intern, active contributors may collectively assume control, but a vote is required. The voting electorate, eligibility, threshold, quorum, voting period, and scope of transferred authority remain undecided.
 
+### Q20 — Who is eligible to vote on contributor control of an abandoned Intern?
+**Selected: A — All contributors.**
+
+Every contributor is eligible to vote, regardless of whether they are currently active. This establishes contribution history, rather than current activity, as the eligibility basis. The definition of a qualifying contributor and the remaining voting mechanics are still open.
+
 ## Next survey areas
 
 Continue one major question at a time. Areas to establish include:
@@ -235,7 +240,7 @@ For every future decision:
 
 ## Change log
 
-- 2026-12-18: Recorded Q19: active contributors may collectively assume control of an abandoned Intern, with a vote required (B). Voting rules and transfer-of-authority details remain open. Advanced survey position to Q20.\n- 2026-12-18: Recorded Q18: conditional withdrawal (B). Contributors may withdraw, but existing commitments must first be resolved. Advanced survey position to Q19.\n- 2026-12-18: Recorded Q17: author decides when participants disagree about contribution requirements, deadlines, or changes (A). Advanced survey position to Q18.
+- 2026-12-18: Recorded Q20: all contributors are eligible to vote on assuming control of an abandoned Intern, regardless of current activity (A). The qualifying-contributor definition and remaining voting mechanics remain open. Advanced survey position to Q21.\n- 2026-12-18: Recorded Q19: active contributors may collectively assume control of an abandoned Intern, with a vote required (B). Voting rules and transfer-of-authority details remain open. Advanced survey position to Q20.\n- 2026-12-18: Recorded Q18: conditional withdrawal (B). Contributors may withdraw, but existing commitments must first be resolved. Advanced survey position to Q19.\n- 2026-12-18: Recorded Q17: author decides when participants disagree about contribution requirements, deadlines, or changes (A). Advanced survey position to Q18.
 - 2026-12-18: Recorded Q16: authors and contributors jointly agree on contribution structure and changes (C). Advanced survey position to Q17.
 - 2026-12-18: Recorded Q15: adaptive contribution structure (D). Interexa selects an appropriate level of structure based on Intern purpose; informal interactions remain informal while suitable projects/collaborations can use structured workflows. Advanced survey position to Q16.
 - 2026-12-18: Recorded Q14: intelligent participation (D), combining Interexa-discovered contributor invitations with independently initiated permitted interactions under privacy and permission rules. Advanced survey position to Q15.
