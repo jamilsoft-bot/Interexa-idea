@@ -10,7 +10,11 @@ This document prevents unresolved matters from being mistaken for established re
 - Q15 selected adaptive contribution structure (D): Interexa chooses an appropriate level of structure based on Intern purpose; informal interactions remain informal while suitable projects/collaborations can use structured workflows.
 - Q16 selected joint agreement (C): authors and contributors jointly agree on contribution structure and changes; Interexa may facilitate.
 - Q17 selected author decision authority (A): when participants disagree about contribution requirements, deadlines, or changes, the Intern author has final decision-making authority over the contribution structure.
-- Q18 selected conditional withdrawal (B): contributors may withdraw, but existing commitments must first be resolved.\n- Q19 selected contributor takeover of an abandoned Intern, subject to a required vote (B).\n- Q20 selected all contributors as eligible voters, regardless of current activity (A). The qualifying-contributor definition, quorum, threshold, timing, and scope of transferred authority remain open.\n- Continue one major question at a time. The next survey question is Q21.
+- Q18 selected conditional withdrawal (B): contributors may withdraw, but existing commitments must first be resolved.\n- Q19 selected contributor takeover of an abandoned Intern, subject to a required vote (B).\n- Q20 selected all contributors as eligible voters, regardless of current activity (A). The qualifying-contributor definition, quorum, threshold, timing, and scope of transferred authority remain open.\n- Survey status: paused. Q21 has been presented but not answered; resume there when the user returns to the survey.
+
+## Survey checkpoint — 2026-12-18
+
+The survey is paused after Q20. Q21 has been presented but remains unanswered. No Q21 option is selected. Resume from Q21 when explicitly requested.
 
 ## Known open product decisions
 
