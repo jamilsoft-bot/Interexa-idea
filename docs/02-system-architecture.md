@@ -36,6 +36,36 @@ Interexa may integrate with relevant Jamilsoft products and shared services thro
 6. Design extension points around Interexa's actual domains rather than supporting hypothetical third-party applications.
 7. Treat PHP 8+ as the confirmed runtime baseline; select the minimum supported PHP 8.x release and compatibility policy before implementation depends on them.
 
+### JamilX foundation review — `Jx-with-webSocket`
+
+A source-level review of the JamilX `Jx-with-webSocket` branch was completed on 2026-12-18 to test its suitability as the starting point for Interexa Framework.
+
+**Assessment:** suitable as the inherited foundation, subject to controlled evolution and verification. The review supports preserving the JamilX architectural model rather than replacing it with an unrelated conventional MVC architecture.
+
+Inherited structures worth retaining and evolving:
+
+- The HTTP request lifecycle and convention-based `JX_Route` / Service dispatch.
+- The Service, Action, Container, and Prototype conventions.
+- The `Apps/` modular application structure.
+- The `scripts/` extension-loading boundary for optional infrastructure.
+- The CLI, database migration, and task-oriented foundations where verified fit is established.
+
+The branch's WebSocket design is deliberately independent of the normal HTTP lifecycle: its scripts entry point is side-effect free and its server is intended to run as a separate PHP CLI process. This is an architectural scaffold, **not an implemented WebSocket server**. Listener, handshake, frame handling, connections, dispatch, authentication, security controls, automated tests, and deployment verification remain unimplemented or unverified.
+
+The branch also contains a Task Engine and an Amelio integration. The Task Engine is a promising workflow foundation, but it does not by itself establish durable queues, persistent execution, retries, rollback, or authorization. Amelio is an available integration candidate, not a confirmed requirement that Interexa must adopt; Interexa's domain intelligence, discovery, ranking, and suitability logic must remain distinct from model/provider execution infrastructure.
+
+**Required controlled evolution before production reliance:**
+
+1. Improve route registration, collision handling, HTTP method support, parameters, middleware, and API versioning without discarding the inherited routing model.
+2. Replace or constrain unrestricted class/file discovery with predictable module registration and dependency/loading rules as the codebase grows.
+3. Establish explicit domain/application logic boundaries for complex areas such as wallets, identity, permissions, and discovery.
+4. Review authentication, authorization, session handling, privacy enforcement, and auditability independently; branch presence is not proof of production readiness.
+5. Verify Task Engine execution semantics and add durable execution facilities only where Interexa workflows require them.
+6. Implement and test WebSocket transport and security before treating real-time communication as an available capability.
+7. Resolve PHP compatibility: the branch documentation identifies PHP 8.1+ for its current Task Engine/Fiber usage, while the Interexa baseline remains PHP 8+ until a minimum supported 8.x release is explicitly selected. The branch also contains an outdated PHP 7.3 hosting handler that must not define Interexa's runtime policy.
+
+This is a source-level architecture review, not a complete code audit, runtime test, security audit, or decision to copy the branch unchanged. Interexa owns the fork and must selectively retain, adapt, replace, or omit inherited components.
+
 ### Conceptual backend layers
 
 The following is a directional decomposition, not a finalized code or deployment structure:
