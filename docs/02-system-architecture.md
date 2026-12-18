@@ -261,3 +261,25 @@ The detailed backend specification has begun. The following choices are user-con
 ### Remaining backend engineering decisions
 The following remain open: minimum hosting-compatible MySQL version; detailed naming grammar and module prefix registry; UUID versus ULID for public identifiers; key lengths and index strategy; migration rollback/forward-fix policy; PDO connection and error-handling conventions; transaction boundaries and external-side-effect coordination; and the detailed framework, API, security, testing, and deployment specifications.
 
+## Confirmed database engineering specification — 2026-12-18
+
+The detailed backend specification has confirmed the following database decisions:
+
+- **Runtime:** PHP 8.2 minimum.
+- **Database engine:** MySQL. Minimum supported MySQL version remains open pending shared-hosting compatibility checks.
+- **Access methods:** Preserve MySQLi in inherited JamilX components using `$Jx_db`; use PDO for new Interexa upgrades. Both access the same primary MySQL database; no forced rewrite.
+- **Database organization:** One primary database with logically separated, module-owned tables.
+- **Schema management:** PHP migration runner with version-controlled SQL migrations.
+- **Transactions:** Use transactions for operations involving multiple related database changes, with appropriate exceptions for external side effects. Commit only after the required transactional work succeeds; roll back on failure. External side effects require separate coordination.
+- **Naming:** Independent Interexa database naming standard with module-specific table prefixes.
+- **Identifiers:** Hybrid identifiers: internal auto-incrementing integer IDs and public UUID v7 identifiers.
+- **Relationships:** Hybrid integrity enforcement. Use MySQL foreign-key constraints where appropriate; handle special relationships at application level, with PHP-side validation regardless.
+- **Connections:** One shared primary database connection by default. Separate connections are permitted when technically justified.
+- **Configuration:** Reuse the existing JamilX configuration system. Extend it only for genuine Interexa requirements rather than introducing a competing configuration system.
+- **Database diagnostics:** Detailed database errors are selected for development/debugging. Do not expose SQL statements, credentials, or sensitive database details to ordinary public users in production; use controlled diagnostics and safe public-facing errors.
+- **Database outages:** Combine retry and graceful degradation. Retry only appropriate transient connection failures, fail safely when recovery is unsuccessful, and keep database-independent features available where possible. Do not blindly retry non-idempotent writes.
+
+### Remaining database engineering details
+
+The following remain open: minimum MySQL version; exact naming grammar and module prefixes; migration locking and failure recovery; foreign-key exceptions and deletion policies; connection lifecycle/pooling details; configuration extension details; logging/diagnostic access controls; retry limits/backoff and operation idempotency; and the exact scope of graceful degradation. Shared-hosting capabilities must be verified before relying on optional services or runtime features.
+
