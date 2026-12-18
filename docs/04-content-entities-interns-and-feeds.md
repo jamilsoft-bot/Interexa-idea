@@ -158,3 +158,10 @@ Authors and contributors jointly agree on the structure of a contribution and an
 When the author and contributors disagree about contribution requirements, deadlines, or changes, the Intern author has final decision-making authority over the contribution structure.
 
 The detailed boundaries of this authority remain open, including how participant withdrawal, existing commitments, disputes, and platform-level protections are handled. The author-decision rule should not be interpreted as automatically overriding other platform rules or applicable rights.
+
+
+### Contributor withdrawal
+
+**Q18 decision: B — Conditional withdrawal.**
+
+A contributor may withdraw from a contribution, but existing commitments must first be resolved. The exact resolution process remains open; it may need to account for outstanding deliverables, agreed responsibilities, handover, deadlines, and any mutually accepted changes. Do not interpret this decision as requiring a contributor to remain indefinitely or as allowing commitments to be ignored.
