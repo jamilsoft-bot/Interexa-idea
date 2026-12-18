@@ -4,12 +4,13 @@ This document prevents unresolved matters from being mistaken for established re
 
 ## Current survey position
 
-- Q6–Q16 have recorded decisions.
+- Q6–Q17 have recorded decisions.
 - Q13 selected the combined social, economic, and productive interaction scope (A+B+C); custom interaction types from option D were not selected.
 - Q14 selected intelligent participation (D): Interexa may identify and invite useful contributors, while users can independently initiate permitted interactions, subject to privacy and permissions.
 - Q15 selected adaptive contribution structure (D): Interexa chooses an appropriate level of structure based on Intern purpose; informal interactions remain informal while suitable projects/collaborations can use structured workflows.
-- Q16 selected joint agreement (C): authors and contributors jointly agree on contribution structure and changes; Interexa may facilitate but does not unilaterally determine the agreement.\n- Q17 is pending.
-- Continue one major question at a time.
+- Q16 selected joint agreement (C): authors and contributors jointly agree on contribution structure and changes; Interexa may facilitate.
+- Q17 selected author decision authority (A): when participants disagree about contribution requirements, deadlines, or changes, the Intern author has final decision-making authority over the contribution structure.
+- Continue one major question at a time. The next survey question is Q18.
 
 ## Known open product decisions
 
@@ -18,7 +19,9 @@ This document prevents unresolved matters from being mistaken for established re
 - Detailed Intern editing, deletion, archiving, expiry, versioning, and moderation lifecycle.
 - Detailed interaction mechanics, contribution workflows, invitation/acceptance rules, progress tracking, initiation permissions, and participation eligibility.
 - Triggers and templates for structured contributions; milestones, deliverables, progress tracking, and completion criteria.
-- Rules for recording agreement, handling disagreements, and managing changes when contributors join or leave.
+- Boundaries of author decision authority, including participant withdrawal, existing commitments, dispute handling, and platform-level protections.
+- How contribution agreements and changes are recorded and communicated.
+- How disagreements are escalated or reviewed where appropriate.
 - Whether Interns can be reshared, quoted, embedded, or collaboratively authored.
 - Detailed audience options, defaults, and per-format restrictions.
 - How authors may revise audience boundaries after publication.
