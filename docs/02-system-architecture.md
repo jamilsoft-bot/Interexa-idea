@@ -8,10 +8,43 @@ Interexa is a product within the Jamilsoft Technologies ecosystem, not an indepe
 |---|---|
 | Jamilsoft Technologies | Parent company/technology ecosystem responsible for strategic direction and portfolio governance. |
 | Jamilsoft Studio | Development and production environment that may be used to build and maintain Interexa. |
-| JamilX | Separate PHP framework and potential technical extension/foundation where explicitly integrated; not the same product as Jamilsoft Studio. |
+| JamilX | Separate PHP framework and origin of the Interexa framework fork. Interexa will not depend on ongoing upstream JamilX updates. |
+| Interexa Framework | Interexa-owned PHP framework forked from JamilX, gradually renamed and evolved exclusively for Interexa. |
 | Interexa | Intelligent discovery and connection platform within the Jamilsoft product portfolio. |
 
-Interexa should integrate with relevant Jamilsoft products and shared services through explicit APIs and contracts. Preserve modular boundaries; ecosystem integration does not require a monolith.
+Interexa may integrate with relevant Jamilsoft products and shared services through explicit APIs and contracts. Preserve modular boundaries; ecosystem integration does not require a monolith and does not create an upstream framework dependency.
+
+## Confirmed framework and backend direction
+
+### Ownership and lineage
+
+- The Interexa backend will use **PHP**.
+- Its framework will originate as a fork of JamilX.
+- The fork becomes an independently maintained, Interexa-owned codebase.
+- The framework identity will transition gradually: JamilX naming and internal structures may remain temporarily where practical, followed by a deliberate transition to **Interexa Framework**.
+- The framework is **exclusively for Interexa**. It is not intended to remain a general-purpose framework or to support unrelated applications.
+- Interexa will not automatically receive JamilX updates. Framework changes, maintenance, security fixes, compatibility decisions, versioning, documentation, and releases are Interexa's responsibility.
+- Any future selective reuse or porting of upstream JamilX code requires an explicit decision and review; no upstream synchronization is assumed.
+
+### Architectural consequences
+
+1. Treat the fork as an independent product codebase, not as a downstream installation that tracks JamilX.
+2. Establish clear ownership of the repository, release process, issue tracking, documentation, and security maintenance.
+3. Preserve useful inherited foundations where they serve Interexa; redesign or remove components that do not.
+4. Avoid premature rewriting. First understand the inherited framework, identify dependencies, and migrate naming and internals in controlled stages.
+5. Keep framework infrastructure separate from Interexa domain modules, even though both are developed for this one platform.
+6. Design extension points around Interexa's actual domains rather than supporting hypothetical third-party applications.
+7. Record PHP version requirements and compatibility policy as explicit technical decisions before implementation depends on them.
+
+### Conceptual backend layers
+
+The following is a directional decomposition, not a finalized code or deployment structure:
+
+- **Framework core:** application bootstrap, configuration, routing, request/response handling, error handling, database abstraction, security primitives, logging, and shared infrastructure.
+- **Interexa domain modules:** identity, profiles, interests, personal context, goals/capabilities, entities, Interns, connections, communities, discovery, opportunities, wallets, trust, notifications, communication, administration, and integrations.
+- **Specialized capabilities:** intelligence/model orchestration, semantic search, recommendation processing, real-time communication, background jobs, analytics, and external data ingestion. These may begin inside the application and be separated only when justified by operational or technical needs.
+
+Do not treat this conceptual layering as a decision to use microservices.
 
 ## Architectural principles
 
@@ -25,6 +58,8 @@ Interexa should integrate with relevant Jamilsoft products and shared services t
 8. **Contextual intelligence:** ranking and recommendations should use context without confusing suitability with global quality.
 9. **Progressive maturity:** build toward the full platform, with foundations designed to support later capabilities.
 10. **No undocumented assumptions:** mark unresolved technical decisions as open rather than presenting guesses as confirmed architecture.
+11. **Framework independence:** Interexa's runtime and release lifecycle must not rely on automatic upstream JamilX changes.
+12. **Purposeful scope:** framework complexity should be justified by Interexa requirements, not by a need to serve unrelated applications.
 
 ## Conceptual domain map
 
@@ -68,6 +103,21 @@ The user wants two directional connection measures, distinct from topic interest
 
 Compact UI labels under consideration: **Connected by** and **Connected to**. Final terminology remains open. Avoid using the word “Interests” alone for these counts because it is also used for semantic topics.
 
-## Architecture decisions still open
+## Remaining technology decisions
 
-Technology stack, deployment topology, data stores, event infrastructure, search engine, model orchestration, API gateway, identity federation, JamilX service boundaries, external integration contracts, and service decomposition have not yet been finalized by the survey.
+Only the backend language and framework lineage/ownership/scope have been decided so far. The following remain open and must not be inferred from the PHP/JamilX-fork decision:
+
+- PHP version and supported runtime matrix.
+- Framework internal architecture, routing conventions, module loading, dependency management, and testing strategy.
+- Frontend language, framework, rendering strategy, and client architecture.
+- API style and versioning.
+- Primary database and any graph-oriented data store.
+- Cache, search, vector retrieval, object/file storage, queues, and event infrastructure.
+- Real-time transport and background processing.
+- Authentication, authorization, identity federation, and session strategy.
+- AI/model stack and model-serving architecture.
+- Hosting, deployment topology, scaling, backup, disaster recovery, and observability.
+- Exact integration contracts with Jamilsoft products and services.
+- Whether specialized capabilities should run in-process or as separate services.
+
+These decisions should be evaluated against Interexa's functional requirements, operating constraints, security, maintainability, and long-term ownership.
