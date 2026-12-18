@@ -122,6 +122,17 @@ The confirmed interaction scope includes:
 
 The user selected the combined scope of A, B and C. Option D's additional provision for custom interaction types was not selected. This does not prevent specific additional interaction types from being considered through later decisions.
 
-### Interaction initiation and participation — pending
+### Intelligent interaction initiation and participation
 
-Q14 will establish who may initiate interactions and contributions, and whether participation is limited to the Intern's author, its audience, or other eligible users/entities.
+**Q14 decision: D — Intelligent participation.**
+
+Interexa identifies potentially useful contributors and may invite relevant people/entities to participate. Users can also independently initiate permitted interactions.
+
+Participation must respect:
+- The Intern author's audience and privacy boundaries.
+- The permissions and eligibility of the invited or initiating user/entity.
+- Any applicable contribution or interaction restrictions.
+
+Intelligent discovery and invitations do not authorize Interexa to bypass audience settings or grant access that would otherwise be unavailable.
+
+The detailed invitation, acceptance, contribution, progress, and completion lifecycle remains to be established.
