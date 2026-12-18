@@ -150,3 +150,11 @@ Not every interaction should become a formal task or commitment. Exact triggers,
 **Q16 decision: C — Joint agreement.**
 
 Authors and contributors jointly agree on the structure of a contribution and any changes to it. Interexa may facilitate the process, but the structure is based on agreement between the participating parties.
+
+### Disagreement authority
+
+**Q17 decision: A — Author decides.**
+
+When the author and contributors disagree about contribution requirements, deadlines, or changes, the Intern author has final decision-making authority over the contribution structure.
+
+The detailed boundaries of this authority remain open, including how participant withdrawal, existing commitments, disputes, and platform-level protections are handled. The author-decision rule should not be interpreted as automatically overriding other platform rules or applicable rights.
