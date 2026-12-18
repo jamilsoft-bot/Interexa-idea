@@ -111,12 +111,17 @@ Audience options discussed:
 
 The system may recommend the best audience and distribution settings based on Intern content and purpose, but must not exceed the author's approved boundaries.
 
-## Interactions — pending survey decision
+## Intern interactions
 
-The next unanswered survey question concerns the breadth of Intern interactions. Options presented were:
-- Basic social interactions: reactions, comments, shares, reposts, bookmarks.
-- Social plus economic interactions: gifts, monetary rewards, tokens.
-- Social plus productive interactions: opportunities, resources, mentorship, collaboration, project participation.
-- Fully expressive interactions: all of the above plus custom interaction types initiated by users and entities.
+**Q13 decision: A + B + C combined.**
 
-**Question 13 is pending.** Do not record any option as selected until the user answers.
+The confirmed interaction scope includes:
+- **Social:** reactions, comments, shares, reposts, bookmarks.
+- **Economic:** gifts, monetary rewards, tokens.
+- **Productive:** opportunities, resources, mentorship, collaboration, project participation.
+
+The user selected the combined scope of A, B and C. Option D's additional provision for custom interaction types was not selected. This does not prevent specific additional interaction types from being considered through later decisions.
+
+### Interaction initiation and participation — pending
+
+Q14 will establish who may initiate interactions and contributions, and whether participation is limited to the Intern's author, its audience, or other eligible users/entities.
