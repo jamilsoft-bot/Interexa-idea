@@ -3,7 +3,7 @@
 **Status:** In progress  
 **Checkpoint baseline:** 2026-11-30  
 **Continuation updated:** 2026-12-18  
-**Current position:** Question 15
+**Current position:** Question 16
 
 This document consolidates the original survey checkpoint and the decisions made during its continuation. It is the working record for product discovery and architecture.
 
@@ -205,6 +205,7 @@ For every future decision:
 
 ## Change log
 
+- 2026-12-18: Recorded Q15: adaptive contribution structure (D). Interexa selects an appropriate level of structure based on Intern purpose; informal interactions remain informal while suitable projects/collaborations can use structured workflows. Advanced survey position to Q16.
 - 2026-12-18: Recorded Q14: intelligent participation (D), combining Interexa-discovered contributor invitations with independently initiated permitted interactions under privacy and permission rules. Advanced survey position to Q15.
 - 2026-12-18: Recorded Q13: combined social, economic, and productive interactions (A+B+C). Custom interaction types from D were not selected. Advanced survey position to Q14.
 - 2026-12-05: Updated Interexa's positioning: it is a Jamilsoft Technologies platform/product, not an independent platform or ecosystem. Clarified the relationship to Jamilsoft Studio and JamilX.
