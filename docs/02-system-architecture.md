@@ -237,3 +237,27 @@ Do not assume that shared hosting provides a Redis service, reliable scheduled e
 - Manual test procedures, test records, release criteria, and any later adoption of automated/security/performance testing.
 
 These are open engineering specifications, not additional user selections. The assistant's earlier recommendations for more advanced backup and testing approaches were not selected; the confirmed initial choices remain **A — Basic monitoring/backups** and **A — Manual testing**.
+
+## Confirmed backend engineering decisions — 2026-12-18
+
+The detailed backend specification has begun. The following choices are user-confirmed:
+
+### Runtime and database
+- **PHP minimum:** PHP 8.2.
+- **Database engine:** MySQL.
+- **Minimum MySQL version:** open pending compatibility checks against the intended shared-hosting environment.
+- **Database access:** support both MySQLi and PDO. Preserve MySQLi in inherited JamilX components that use `$Jx_db`; use PDO for new Interexa upgrades and newly developed components. Both access methods connect to the same primary MySQL database. Avoid a forced rewrite of inherited code.
+
+### Database organization and schema evolution
+- **Database topology:** one primary database with logically separated, module-owned tables. No separate database per module by default.
+- **Migrations:** PHP migration runner executing version-controlled SQL migration files. Track unique migration identifiers and execution state; execute migrations in a controlled sequence and protect against unintended re-execution. Destructive changes require particular care and authorization.
+- **Transactions:** use database transactions for operations involving multiple related database changes wherever supported and appropriate. Commit only after all required transactional changes succeed; roll back on failure. External side effects require suitable coordination because they cannot automatically participate in a MySQL transaction.
+
+### Naming and identifiers
+- Establish an **independent Interexa database naming standard** rather than allowing legacy JamilX conventions to dictate new schema design.
+- Use **module-specific table prefixes** to make ownership clear (illustrative examples: `auth_users`, `project_items`, `wallet_transactions`). The final module vocabulary and detailed naming grammar remain to be specified.
+- Use a **hybrid identifier strategy**: auto-incrementing internal primary keys plus public UUID/ULID identifiers. The exact public identifier format and indexing policy remain open.
+
+### Remaining backend engineering decisions
+The following remain open: minimum hosting-compatible MySQL version; detailed naming grammar and module prefix registry; UUID versus ULID for public identifiers; key lengths and index strategy; migration rollback/forward-fix policy; PDO connection and error-handling conventions; transaction boundaries and external-side-effect coordination; and the detailed framework, API, security, testing, and deployment specifications.
+
