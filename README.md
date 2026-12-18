@@ -127,3 +127,6 @@ Additional decisions: internal auto-increment IDs with public UUID v7 identifier
 
 The minimum MySQL version and detailed operational policies remain open pending hosting compatibility checks and engineering specification.
 
+### Database backup policy
+
+The selected initial policy is **manual backups**: an authorized administrator initiates database backups when needed. Automated scheduled backups, point-in-time recovery, off-site replication, and automated restoration testing are not currently included. The operational procedure, access controls, retention, storage location, and restoration verification remain to be specified.
