@@ -26,9 +26,22 @@ This document consolidates the original survey checkpoint and the decisions made
 - It retains a distinct product identity, domain model, UX, and modular implementation while remaining part of the Jamilsoft portfolio.
 
 ### Jamilsoft Technologies relationship
-Interexa is part of the Jamilsoft Technologies product portfolio. Jamilsoft Technologies provides strategic direction and portfolio governance. Jamilsoft Studio is a development/production environment; JamilX is a separate PHP framework and potential technical extension/foundation where explicitly integrated. Interexa remains a distinct product, not an independent ecosystem.
+Interexa is part of the Jamilsoft Technologies product portfolio. Jamilsoft Technologies provides strategic direction and portfolio governance. Jamilsoft Studio is a development/production environment. JamilX is the origin of the independently maintained Interexa Framework fork; Interexa will not automatically consume upstream JamilX updates.
 
-Relevant Jamilsoft products and shared services should integrate through explicit APIs and contracts. Preserve modular boundaries and avoid a forced monolith.
+Relevant Jamilsoft products and shared services may integrate through explicit APIs and contracts. Preserve modular boundaries and avoid a forced monolith.
+
+### Confirmed technology direction — 2026-12-18
+
+The user established these decisions during a separate technology-stack discussion:
+
+- **Backend language:** PHP.
+- **Framework origin:** fork JamilX as the starting point for the Interexa backend framework.
+- **Ownership:** the fork becomes an independently maintained, Interexa-owned codebase.
+- **Framework identity:** retain inherited JamilX naming/internal structures temporarily where practical, then transition gradually to **Interexa Framework**.
+- **Framework scope:** exclusively for Interexa; it is not intended to remain a general-purpose framework or support unrelated applications.
+- **Upstream relationship:** no automatic JamilX updates. Interexa owns framework development, maintenance, security fixes, compatibility decisions, versioning, documentation, and releases. Any selective future reuse of upstream code requires an explicit decision.
+
+These decisions do not determine PHP version, frontend stack, database, API style, framework internals, specialized service technologies, or deployment topology.
 
 ### Development lifecycle
 Foundation → full platform development → internal integration → content/data population → intelligence development → functional maturation → quality/security audit → public launch.
@@ -224,8 +237,9 @@ Continue one major question at a time. Areas to establish include:
 - Privacy and consent.
 - Ranking formulas and anti-manipulation.
 - Fraud/scam governance.
-- JamilX API boundaries.
-- Technical and AI/agent architecture.
+- Interexa Framework internals and PHP runtime requirements.
+- Frontend architecture and technology.
+- API and integration architecture.
 - Data ingestion and provenance.
 - Search, retrieval, recommendations, and feeds.
 - Notifications and analytics.
@@ -244,8 +258,12 @@ For every future decision:
 
 ## Change log
 
+- 2026-12-18: Recorded the technology-stack direction: PHP backend; JamilX fork becomes an independently maintained Interexa-owned framework, gradually renamed to Interexa Framework and developed exclusively for Interexa. No automatic upstream JamilX updates.
 - 2026-12-18: Saved checkpoint. Survey paused at Q21, which has been presented but not answered.
-- 2026-12-18: Recorded Q20: all contributors are eligible to vote on assuming control of an abandoned Intern, regardless of current activity (A). The qualifying-contributor definition and remaining voting mechanics remain open. Advanced survey position to Q21.\n- 2026-12-18: Recorded Q19: active contributors may collectively assume control of an abandoned Intern, with a vote required (B). Voting rules and transfer-of-authority details remain open. Advanced survey position to Q20.\n- 2026-12-18: Recorded Q18: conditional withdrawal (B). Contributors may withdraw, but existing commitments must first be resolved. Advanced survey position to Q19.\n- 2026-12-18: Recorded Q17: author decides when participants disagree about contribution requirements, deadlines, or changes (A). Advanced survey position to Q18.
+- 2026-12-18: Recorded Q20: all contributors are eligible to vote on assuming control of an abandoned Intern, regardless of current activity (A). The qualifying-contributor definition and remaining voting mechanics remain open. Advanced survey position to Q21.
+- 2026-12-18: Recorded Q19: active contributors may collectively assume control of an abandoned Intern, with a vote required (B). Voting rules and transfer-of-authority details remain open. Advanced survey position to Q20.
+- 2026-12-18: Recorded Q18: conditional withdrawal (B). Contributors may withdraw, but existing commitments must first be resolved. Advanced survey position to Q19.
+- 2026-12-18: Recorded Q17: author decides when participants disagree about contribution requirements, deadlines, or changes (A). Advanced survey position to Q18.
 - 2026-12-18: Recorded Q16: authors and contributors jointly agree on contribution structure and changes (C). Advanced survey position to Q17.
 - 2026-12-18: Recorded Q15: adaptive contribution structure (D). Interexa selects an appropriate level of structure based on Intern purpose; informal interactions remain informal while suitable projects/collaborations can use structured workflows. Advanced survey position to Q16.
 - 2026-12-18: Recorded Q14: intelligent participation (D), combining Interexa-discovered contributor invitations with independently initiated permitted interactions under privacy and permission rules. Advanced survey position to Q15.
