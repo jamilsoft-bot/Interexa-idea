@@ -283,3 +283,6 @@ The detailed backend specification has confirmed the following database decision
 
 The following remain open: minimum MySQL version; exact naming grammar and module prefixes; migration locking and failure recovery; foreign-key exceptions and deletion policies; connection lifecycle/pooling details; configuration extension details; logging/diagnostic access controls; retry limits/backoff and operation idempotency; and the exact scope of graceful degradation. Shared-hosting capabilities must be verified before relying on optional services or runtime features.
 
+## Confirmed backend engineering decision — database backups
+
+**Selected: A — Manual backups.** Database backups are initiated manually by an authorized administrator when needed. Automated scheduled backups, point-in-time recovery, off-site replication, and automated restoration testing are not part of the currently selected backup strategy. Backup procedures, access controls, retention, storage location, and restoration verification remain implementation details to define. This records the selected scope; it does not imply that backups are already configured or tested.
