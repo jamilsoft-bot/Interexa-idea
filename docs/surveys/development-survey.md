@@ -3,7 +3,7 @@
 **Status:** In progress  
 **Checkpoint baseline:** 2026-11-30  
 **Continuation updated:** 2026-12-18  
-**Current position:** Question 18
+**Current position:** Question 19
 
 This document consolidates the original survey checkpoint and the decisions made during its continuation. It is the working record for product discovery and architecture.
 
@@ -191,6 +191,11 @@ When the author and contributors disagree about contribution requirements, deadl
 
 The detailed boundaries of this authority—including participant withdrawal, existing commitments, disputes, and any applicable platform-level protections—remain to be specified. This decision records the selected authority model; it does not by itself define enforcement or override other platform rules.
 
+### Q18 — Can contributors withdraw?
+**Selected: B — Conditional withdrawal.**
+
+A contributor may withdraw from a contribution, but existing commitments must first be resolved. The exact process for identifying, fulfilling, transferring, renegotiating, or otherwise resolving commitments remains to be specified.
+
 ## Next survey areas
 
 Continue one major question at a time. Areas to establish include:
@@ -225,7 +230,7 @@ For every future decision:
 
 ## Change log
 
-- 2026-12-18: Recorded Q17: author decides when participants disagree about contribution requirements, deadlines, or changes (A). Advanced survey position to Q18.
+- 2026-12-18: Recorded Q18: conditional withdrawal (B). Contributors may withdraw, but existing commitments must first be resolved. Advanced survey position to Q19.\n- 2026-12-18: Recorded Q17: author decides when participants disagree about contribution requirements, deadlines, or changes (A). Advanced survey position to Q18.
 - 2026-12-18: Recorded Q16: authors and contributors jointly agree on contribution structure and changes (C). Advanced survey position to Q17.
 - 2026-12-18: Recorded Q15: adaptive contribution structure (D). Interexa selects an appropriate level of structure based on Intern purpose; informal interactions remain informal while suitable projects/collaborations can use structured workflows. Advanced survey position to Q16.
 - 2026-12-18: Recorded Q14: intelligent participation (D), combining Interexa-discovered contributor invitations with independently initiated permitted interactions under privacy and permission rules. Advanced survey position to Q15.
