@@ -34,14 +34,14 @@ Relevant Jamilsoft products and shared services may integrate through explicit A
 
 The user established these decisions during a separate technology-stack discussion:
 
-- **Backend language:** PHP.
+- **Backend language/runtime:** PHP 8+.
 - **Framework origin:** fork JamilX as the starting point for the Interexa backend framework.
 - **Ownership:** the fork becomes an independently maintained, Interexa-owned codebase.
 - **Framework identity:** retain inherited JamilX naming/internal structures temporarily where practical, then transition gradually to **Interexa Framework**.
 - **Framework scope:** exclusively for Interexa; it is not intended to remain a general-purpose framework or support unrelated applications.
 - **Upstream relationship:** no automatic JamilX updates. Interexa owns framework development, maintenance, security fixes, compatibility decisions, versioning, documentation, and releases. Any selective future reuse of upstream code requires an explicit decision.
 
-These decisions do not determine PHP version, frontend stack, database, API style, framework internals, specialized service technologies, or deployment topology.
+PHP 8+ is the confirmed runtime baseline; the minimum supported PHP 8.x release and compatibility matrix remain open. These decisions do not determine the frontend stack, database, API style, framework internals, specialized service technologies, or deployment topology.
 
 ### Development lifecycle
 Foundation → full platform development → internal integration → content/data population → intelligence development → functional maturation → quality/security audit → public launch.
@@ -258,6 +258,7 @@ For every future decision:
 
 ## Change log
 
+- 2026-12-18: Confirmed PHP 8+ as the Interexa backend runtime baseline. The minimum supported PHP 8.x release remains open.
 - 2026-12-18: Recorded the technology-stack direction: PHP backend; JamilX fork becomes an independently maintained Interexa-owned framework, gradually renamed to Interexa Framework and developed exclusively for Interexa. No automatic upstream JamilX updates.
 - 2026-12-18: Saved checkpoint. Survey paused at Q21, which has been presented but not answered.
 - 2026-12-18: Recorded Q20: all contributors are eligible to vote on assuming control of an abandoned Intern, regardless of current activity (A). The qualifying-contributor definition and remaining voting mechanics remain open. Advanced survey position to Q21.
