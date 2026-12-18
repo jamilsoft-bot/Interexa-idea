@@ -24,7 +24,22 @@ Interexa is **not primarily another social network, marketplace, or directory**.
 
 Interexa is part of the Jamilsoft Technologies product portfolio. Jamilsoft Technologies owns its strategic direction and governs its place within the wider ecosystem. Interexa retains a distinct product identity, domain model, user experience, and modular architecture; product-level distinction does not make it an independent ecosystem or organization.
 
-Interexa should integrate with relevant Jamilsoft products and shared services through clearly defined APIs and contracts. Integration should preserve modularity and avoid a forced monolithic application.
+Interexa may integrate with relevant Jamilsoft products and shared services through clearly defined APIs and contracts. Such integration must preserve modular boundaries and must not create an ongoing framework dependency on JamilX.
+
+## Interexa Framework
+
+The Interexa backend will be built in **PHP** using an independently maintained framework fork originating from JamilX.
+
+The confirmed direction is:
+
+- Fork JamilX and establish the fork as an Interexa-owned codebase.
+- Gradually transition the framework's identity and naming from JamilX to **Interexa Framework**.
+- Evolve the fork specifically and exclusively for Interexa; it is not intended to remain a general-purpose framework or support unrelated applications.
+- Maintain independent development, architecture, versioning, documentation, security maintenance, and releases.
+- Do not automatically consume upstream JamilX updates. Any reuse of upstream code in the future would require an explicit decision and review; it is not part of the current update model.
+- PHP is the selected backend language.
+
+The framework is distinct from the Interexa platform: it provides the technical foundation on which Interexa's backend and domain modules are built. The precise framework internals, PHP version, module boundaries, database, frontend stack, and supporting infrastructure remain open unless separately decided.
 
 ## Development direction
 
@@ -56,4 +71,4 @@ Expected lifecycle:
 
 This repository is the foundational research and product-specification repository. Survey decisions are progressively incorporated into these documents. Unanswered questions, proposed designs, assumptions, and confirmed decisions must remain distinguishable.
 
-**Survey continuation:** Question 13 is currently pending. Continue one major question at a time; do not restart the survey.
+**Survey continuation:** Question 21 is pending. The survey is paused; resume at Q21 only when the user explicitly requests it.
