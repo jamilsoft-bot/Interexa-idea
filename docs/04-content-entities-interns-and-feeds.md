@@ -165,3 +165,16 @@ The detailed boundaries of this authority remain open, including how participant
 **Q18 decision: B — Conditional withdrawal.**
 
 A contributor may withdraw from a contribution, but existing commitments must first be resolved. The exact resolution process remains open; it may need to account for outstanding deliverables, agreed responsibilities, handover, deadlines, and any mutually accepted changes. Do not interpret this decision as requiring a contributor to remain indefinitely or as allowing commitments to be ignored.
+
+
+### Author inactivity or abandonment
+
+**Q19 decision: B — Contributors take control, with voting required.**
+
+If an author becomes inactive or abandons a collaborative Intern, active contributors may collectively assume control, but a vote is required. The following voting and governance details are not yet decided:
+- Who qualifies as an active contributor and voter.
+- Whether a quorum is required and how it is calculated.
+- The voting threshold and treatment of abstentions or ties.
+- The voting period and how participants are notified.
+- What authority transfers to contributors after a successful vote.
+- How inactivity or abandonment is established and challenged.
