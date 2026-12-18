@@ -119,3 +119,11 @@ The detailed backend specification has confirmed PHP 8.2; MySQL (minimum version
 
 These are architectural decisions, not evidence that hosting compatibility or implementation has already been verified. The exact MySQL minimum version, public identifier format, and detailed schema conventions remain open.
 
+## Backend database engineering checkpoint
+
+The detailed backend specification has confirmed PHP 8.2, MySQL, one primary database with module-owned tables, a PHP migration runner with version-controlled SQL migrations, and hybrid database access (inherited MySQLi via `$Jx_db`; PDO for new Interexa upgrades).
+
+Additional decisions: internal auto-increment IDs with public UUID v7 identifiers; hybrid foreign-key enforcement; shared primary connection by default; reuse of the existing JamilX configuration system; detailed database diagnostics for development/debugging without exposing sensitive internals to ordinary public users in production; and transient-failure retries combined with graceful degradation.
+
+The minimum MySQL version and detailed operational policies remain open pending hosting compatibility checks and engineering specification.
+
