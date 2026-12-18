@@ -273,3 +273,9 @@ Confirmed on 2026-12-18:
 
 These are implementation specifications still to be resolved; they do not change the selected architectural decisions.
 
+### Database backup strategy — confirmed
+
+- **Selected: A — Manual backups.** An authorized administrator initiates database backups when needed.
+- Scheduled automatic backups, point-in-time recovery, off-site replication, and automated restoration testing are not included in the selected strategy.
+- Still to specify: backup procedure/tool, authorized operators, secure storage location, retention, frequency guidance, and how restoration is verified.
+- Operational risk: manual backups depend on an administrator remembering to create them. This limitation is accepted as the current decision and must not be silently replaced with automated backup infrastructure.
