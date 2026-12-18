@@ -178,3 +178,10 @@ If an author becomes inactive or abandons a collaborative Intern, active contrib
 - The voting period and how participants are notified.
 - What authority transfers to contributors after a successful vote.
 - How inactivity or abandonment is established and challenged.
+### Voting eligibility for contributor control
+
+**Q20 decision: A — All contributors.**
+
+All contributors are eligible to vote on whether contributors should assume control of an abandoned Intern, regardless of whether they are currently active. Eligibility is therefore based on having contributed, not on current participation status.
+
+The precise definition of a qualifying contributor and the remaining voting rules—including quorum, approval threshold, voting period, and authority transferred—remain open.
