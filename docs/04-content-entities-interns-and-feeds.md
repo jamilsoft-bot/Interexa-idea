@@ -145,4 +145,8 @@ Interexa determines the appropriate contribution structure based on the purpose 
 
 Not every interaction should become a formal task or commitment. Exact triggers, workflow templates, milestones, deliverables, progress tracking, and completion criteria remain open for later specification.
 
-Who controls the structure and any subsequent changes is a separate unresolved decision.
+### Contribution structure governance
+
+**Q16 decision: C — Joint agreement.**
+
+Authors and contributors jointly agree on the structure of a contribution and any changes to it. Interexa may facilitate the process, but the structure is based on agreement between the participating parties.
