@@ -18,7 +18,7 @@ Interexa may integrate with relevant Jamilsoft products and shared services thro
 
 ### Ownership and lineage
 
-- The Interexa backend will use **PHP**.
+- The Interexa backend will use **PHP 8+**.
 - Its framework will originate as a fork of JamilX.
 - The fork becomes an independently maintained, Interexa-owned codebase.
 - The framework identity will transition gradually: JamilX naming and internal structures may remain temporarily where practical, followed by a deliberate transition to **Interexa Framework**.
@@ -34,7 +34,7 @@ Interexa may integrate with relevant Jamilsoft products and shared services thro
 4. Avoid premature rewriting. First understand the inherited framework, identify dependencies, and migrate naming and internals in controlled stages.
 5. Keep framework infrastructure separate from Interexa domain modules, even though both are developed for this one platform.
 6. Design extension points around Interexa's actual domains rather than supporting hypothetical third-party applications.
-7. Record PHP version requirements and compatibility policy as explicit technical decisions before implementation depends on them.
+7. Treat PHP 8+ as the confirmed runtime baseline; select the minimum supported PHP 8.x release and compatibility policy before implementation depends on them.
 
 ### Conceptual backend layers
 
@@ -107,7 +107,7 @@ Compact UI labels under consideration: **Connected by** and **Connected to**. Fi
 
 Only the backend language and framework lineage/ownership/scope have been decided so far. The following remain open and must not be inferred from the PHP/JamilX-fork decision:
 
-- PHP version and supported runtime matrix.
+- Minimum supported PHP 8.x release and supported runtime matrix.
 - Framework internal architecture, routing conventions, module loading, dependency management, and testing strategy.
 - Frontend language, framework, rendering strategy, and client architecture.
 - API style and versioning.
