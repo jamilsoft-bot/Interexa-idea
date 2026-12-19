@@ -24,64 +24,6 @@ CREATE TABLE `apps` (
   `app_others` longtext DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
 
-CREATE TABLE `blogs` (
-  `id` int(11) NOT NULL,
-  `name` varchar(100) NOT NULL,
-  `type` varchar(100) NOT NULL DEFAULT 'blog',
-  `category` varchar(100) NOT NULL DEFAULT 'uncatigorized',
-  `url` varchar(100) NOT NULL,
-  `owner` varchar(100) NOT NULL,
-  `author` varchar(100) NOT NULL,
-  `logo` varchar(100) NOT NULL,
-  `description` text NOT NULL,
-  `summary` varchar(255) DEFAULT NULL,
-  `keywords` varchar(255) DEFAULT 'jamilsoft, blog, jamilpress',
-  `theme` longtext DEFAULT NULL,
-  `data` longtext NOT NULL,
-  `date_reg` datetime NOT NULL DEFAULT current_timestamp(),
-  `date_update` datetime DEFAULT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
-
-CREATE TABLE `blog_categories` (
-  `id` int(11) NOT NULL,
-  `name` varchar(150) NOT NULL,
-  `slug` varchar(180) NOT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
-
-CREATE TABLE `blog_posts` (
-  `id` int(11) NOT NULL,
-  `title` varchar(255) NOT NULL,
-  `slug` varchar(255) NOT NULL,
-  `excerpt` text DEFAULT NULL,
-  `content` longtext DEFAULT NULL,
-  `status` varchar(20) NOT NULL DEFAULT 'draft',
-  `featured_image` varchar(255) DEFAULT NULL,
-  `seo_title` varchar(255) DEFAULT NULL,
-  `seo_description` varchar(255) DEFAULT NULL,
-  `published_at` datetime DEFAULT NULL,
-  `created_at` datetime NOT NULL DEFAULT current_timestamp(),
-  `updated_at` datetime NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp(),
-  `author_id` int(11) DEFAULT NULL,
-  `category_id` int(11) DEFAULT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
-
-CREATE TABLE `blog_post_tags` (
-  `post_id` int(11) NOT NULL,
-  `tag_id` int(11) NOT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
-
-CREATE TABLE `blog_subscribers` (
-  `id` int(11) NOT NULL,
-  `email` varchar(255) NOT NULL,
-  `created_at` datetime NOT NULL DEFAULT current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
-
-CREATE TABLE `blog_tags` (
-  `id` int(11) NOT NULL,
-  `name` varchar(150) NOT NULL,
-  `slug` varchar(180) NOT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
-
 CREATE TABLE `cart` (
   `id` int(11) NOT NULL,
   `item_id` int(11) NOT NULL,
