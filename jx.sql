@@ -454,22 +454,16 @@ ALTER TABLE `apps`
   ADD PRIMARY KEY (`id`);
 
 --
--- Indexes for table `blog_categories`
 --
 --
--- Indexes for table `blog_posts`
 --
 --
--- Indexes for table `blog_post_tags`
 --
 --
--- Indexes for table `blog_subscribers`
 --
 --
--- Indexes for table `blog_tags`
 --
 --
--- Indexes for table `categories`
 --
 --
 --
@@ -592,16 +586,12 @@ ALTER TABLE `apps`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=10;
 
 --
--- AUTO_INCREMENT for table `blog_categories`
 --
 --
--- AUTO_INCREMENT for table `blog_posts`
 --
 --
--- AUTO_INCREMENT for table `blog_subscribers`
 --
 --
--- AUTO_INCREMENT for table `blog_tags`
 --
 --
 --
