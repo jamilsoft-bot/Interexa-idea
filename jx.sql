@@ -219,23 +219,10 @@ INSERT INTO `apps` (`id`, `app_id`, `app_name`, `app_fullname`, `app_summary`, `
 -- --------------------------------------------------------
 
 --
--- Table structure for table `options`
 --
 
-CREATE TABLE `options` (
-  `id` int(11) NOT NULL,
-  `name` varchar(100) NOT NULL,
-  `value` longtext NOT NULL,
-  `others` longtext DEFAULT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
-
 --
--- Dumping data for table `options`
 --
-
-INSERT INTO `options` (`id`, `name`, `value`, `others`) VALUES
-(1, 'cprofile', '{\"name\":\"Jamilsoft Technologies\",\"summary\":\"Jamilsoft Technologies\",\"industry\":\"Jamilsoft Technologies\",\"country\":\"Nigeria\",\"city\":\"Bauchi\",\"street\":\"Gwallaga Street\",\"website\":\"Jamilsoft Technologies\",\"email\":\"myakububauchi@gmail.com\",\"phone\":\"+2349011050365\",\"rc\":\"877\"}', NULL),
-(0, 'cprofile', '{\"action\":\"save_company\",\"name\":\"Jamilsoft Technologies\",\"summary\":\"Jamilsoft Technologies\",\"industry\":\"Fintech, E-commerce\",\"country\":\"Nigeria\",\"city\":\"Bauchi\",\"street\":\"Gwallaga Street\",\"website\":\"https:\\/\\/jamilsoft.com.ng\",\"email\":\"myakububauchi@gmail.com\",\"phone\":\"+2349011050365\",\"rc\":\"877\"}', NULL);
 
 -- --------------------------------------------------------
 
