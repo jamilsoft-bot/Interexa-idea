@@ -56,6 +56,17 @@ CREATE TABLE `apps` (
 
 
 
+
+
+CREATE TABLE `options` (
+  `id` int(11) NOT NULL,
+  `name` varchar(100) NOT NULL,
+  `value` longtext NOT NULL,
+  `others` longtext DEFAULT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+INSERT INTO `options` (`id`, `name`, `value`, `others`) VALUES
+(1, 'cprofile', '{"name":"Jamilsoft Technologies","summary":"Jamilsoft Technologies","industry":"Jamilsoft Technologies","country":"Nigeria","city":"Bauchi","street":"Gwallaga Street","website":"Jamilsoft Technologies","email":"myakububauchi@gmail.com","phone":"+2349011050365","rc":"877"}', NULL);
 CREATE TABLE `userlist` (
   `user_id` int(11) NOT NULL,
   `email` varchar(500) NOT NULL,
