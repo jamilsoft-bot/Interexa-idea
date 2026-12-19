@@ -110,22 +110,6 @@ CREATE TABLE `cart` (
 -- Table structure for table `categories`
 --
 
-CREATE TABLE `categories` (
-  `id` int(11) NOT NULL,
-  `name` varchar(100) NOT NULL,
-  `description` longtext NOT NULL,
-  `summary` varchar(255) NOT NULL DEFAULT 'Summary of the Category',
-  `parent` varchar(100) NOT NULL,
-  `owner` varchar(100) NOT NULL,
-  `date` datetime NOT NULL DEFAULT current_timestamp(),
-  `updated` datetime DEFAULT NULL,
-  `privacy` varchar(100) NOT NULL DEFAULT 'public',
-  `status` varchar(100) NOT NULL DEFAULT 'published',
-  `author` int(11) NOT NULL,
-  `image` varchar(100) NOT NULL,
-  `keywords` varchar(100) DEFAULT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
-
 -- --------------------------------------------------------
 
 --
