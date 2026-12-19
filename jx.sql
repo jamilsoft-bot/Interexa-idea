@@ -320,31 +320,9 @@ CREATE TABLE `group_msgs` (
 -- Table structure for table `k_applicants`
 --
 
-CREATE TABLE `k_applicants` (
-  `id` int(11) NOT NULL,
-  `name` varchar(100) NOT NULL,
-  `class` varchar(100) NOT NULL,
-  `dob` varchar(100) NOT NULL,
-  `phone` varchar(100) NOT NULL,
-  `gender` varchar(100) NOT NULL,
-  `address` varchar(100) NOT NULL,
-  `picture` varchar(100) DEFAULT NULL,
-  `parent` longtext NOT NULL,
-  `date` datetime NOT NULL DEFAULT current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
-
 --
 -- Dumping data for table `k_applicants`
 --
-
-INSERT INTO `k_applicants` (`id`, `name`, `class`, `dob`, `phone`, `gender`, `address`, `picture`, `parent`, `date`) VALUES
-(1, 'Muhammad Jamil', 'H1A', '2022-01-06', '+2349011050365', 'Male', 'Gwallaga Street', '204-2047214_download-free-png-quran-png-download-png-image.png', '{\"Name\":\"Muhammad Jamil\",\"Job\":\"driver\",\"Relation\":\"Father\",\"Address\":\"Gwallaga Street\",\"Phone\":\"+2349011050365\",\"City\":\"Bauchi\",\"Gender\":\"Male\",\"State\":\"Bauchi\"}', '2022-01-30 13:25:30'),
-(2, 'Jamilsoft Dynamic', 'P1A', '1997-07-08', '09011050365', 'Male', 'Gwallaga street', 'kamallogo.png', '{\"Name\":\"Muhammad Jamil\",\"Job\":\"driver\",\"Relation\":\"Father\",\"Address\":\"Gwallaga Street\",\"Phone\":\"+2349011050365\",\"City\":\"Bauchi\",\"Gender\":\"Male\",\"State\":\"Bauchi\"}', '2022-05-09 21:00:06'),
-(3, 'Hamza Idris', 'P6C', '2022-05-13', '+2349011050365', 'Male', 'Gwallaga Street', 'kamallogo.png', '{\"Name\":\"Jamilsoft Dynamic\",\"Job\":\"driver\",\"Relation\":\"Father\",\"Address\":\"Gwallaga street\",\"Phone\":\"09011050365\",\"City\":\"Bauchi\",\"Gender\":\"Male\",\"State\":\"Bauchi\"}', '2022-05-11 12:56:24'),
-(4, 'Muhammad Jamil', 'P3C', '2022-05-19', '+2349011050365', 'Male', 'Gwallaga Street', '43-430880_al-quran-png-transparent-png.png', '{\"Name\":\"Muhammad Jamil\",\"Job\":\"driver\",\"Relation\":\"Father\",\"Address\":\"Gwallaga Street\",\"Phone\":\"+2349011050365\",\"City\":\"Bauchi\",\"Gender\":\"Male\",\"State\":\"Bauchi\"}', '2022-05-15 12:05:18'),
-(5, 'Shukra khalid', 'P5D', '2022-05-20', '+2349011050365', 'Male', 'Gwallaga Street', '43-430880_al-quran-png-transparent-png.png', '{\"Name\":\"Muhammad Jamil\",\"Job\":\"driver\",\"Relation\":\"Father\",\"Address\":\"Gwallaga Street\",\"Phone\":\"+2349011050365\",\"City\":\"Bauchi\",\"Gender\":\"Male\",\"State\":\"Bauchi\"}', '2022-05-16 09:32:28'),
-(6, 'Maryam Musa Lele', 'P2C', '2022-05-28', '09011050365', 'Male', 'Gwallaga street', '204-2047214_download-free-png-quran-png-download-png-image.png', '{\"Name\":\"Muhammad Jamil\",\"Job\":\"driver\",\"Relation\":\"Father\",\"Address\":\"Gwallaga Street\",\"Phone\":\"+2349011050365\",\"City\":\"Bauchi\",\"Gender\":\"Male\",\"State\":\"Bauchi\"}', '2022-05-17 11:59:28'),
-(7, 'Riyad Auwal', 'P2B', '2022-05-19', '+2349011050365', 'Male', 'Gwallaga Street', '358215-middle.png', '{\"Name\":\"Muhammad Jamil\",\"Job\":\"driver\",\"Relation\":\"Father\",\"Address\":\"Gwallaga Street\",\"Phone\":\"+2349011050365\",\"City\":\"Bauchi\",\"Gender\":\"Male\",\"State\":\"Bauchi\"}', '2022-05-17 18:18:58');
 
 -- --------------------------------------------------------
 
@@ -788,26 +766,9 @@ INSERT INTO `users` (`id`, `username`, `password`, `role`, `city`, `country`, `e
 -- Table structure for table `user_experiences`
 --
 
-CREATE TABLE `user_experiences` (
-  `id` int(11) NOT NULL,
-  `user_id` int(10) UNSIGNED NOT NULL,
-  `title` varchar(255) NOT NULL,
-  `company_name` varchar(255) NOT NULL,
-  `location` varchar(100) DEFAULT NULL,
-  `start_date` date NOT NULL,
-  `end_date` date DEFAULT NULL,
-  `is_current` tinyint(1) NOT NULL DEFAULT 0,
-  `description` text DEFAULT NULL,
-  `created_at` timestamp NOT NULL DEFAULT current_timestamp(),
-  `updated_at` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
-
 --
 -- Dumping data for table `user_experiences`
 --
-
-INSERT INTO `user_experiences` (`id`, `user_id`, `title`, `company_name`, `location`, `start_date`, `end_date`, `is_current`, `description`, `created_at`, `updated_at`) VALUES
-(1, 0, 'manager', 'Jamilsoft Technologies', 'gwallaga', '2025-12-05', '2025-12-10', 0, 'hgfhgfh', '2025-12-08 09:25:07', '2025-12-08 09:25:07');
 
 -- --------------------------------------------------------
 
@@ -1098,9 +1059,6 @@ ALTER TABLE `userlist`
 --
 -- Indexes for table `user_experiences`
 --
-ALTER TABLE `user_experiences`
-  ADD PRIMARY KEY (`id`);
-
 --
 -- Indexes for table `user_posts`
 --
@@ -1287,9 +1245,6 @@ ALTER TABLE `userlist`
 --
 -- AUTO_INCREMENT for table `user_experiences`
 --
-ALTER TABLE `user_experiences`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
-
 --
 -- AUTO_INCREMENT for table `user_posts`
 --
