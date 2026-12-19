@@ -91,7 +91,6 @@ INSERT INTO `apps` (`id`, `app_id`, `app_name`, `app_fullname`, `app_summary`, `
 -- --------------------------------------------------------
 
 --
--- Table structure for table `cart`
 --
 
 
@@ -105,7 +104,6 @@ INSERT INTO `apps` (`id`, `app_id`, `app_name`, `app_fullname`, `app_summary`, `
 -- --------------------------------------------------------
 
 --
--- Table structure for table `comments`
 --
 
 
@@ -113,7 +111,6 @@ INSERT INTO `apps` (`id`, `app_id`, `app_name`, `app_fullname`, `app_summary`, `
 -- --------------------------------------------------------
 
 --
--- Table structure for table `course_contents`
 --
 
 
@@ -121,7 +118,6 @@ INSERT INTO `apps` (`id`, `app_id`, `app_name`, `app_fullname`, `app_summary`, `
 -- --------------------------------------------------------
 
 --
--- Table structure for table `customers`
 --
 
 
@@ -129,7 +125,6 @@ INSERT INTO `apps` (`id`, `app_id`, `app_name`, `app_fullname`, `app_summary`, `
 -- --------------------------------------------------------
 
 --
--- Table structure for table `ecorders`
 --
 
 
@@ -137,7 +132,6 @@ INSERT INTO `apps` (`id`, `app_id`, `app_name`, `app_fullname`, `app_summary`, `
 -- --------------------------------------------------------
 
 --
--- Table structure for table `email_logs`
 --
 
 
@@ -145,7 +139,6 @@ INSERT INTO `apps` (`id`, `app_id`, `app_name`, `app_fullname`, `app_summary`, `
 -- --------------------------------------------------------
 
 --
--- Table structure for table `email_queue`
 --
 
 
@@ -153,7 +146,6 @@ INSERT INTO `apps` (`id`, `app_id`, `app_name`, `app_fullname`, `app_summary`, `
 -- --------------------------------------------------------
 
 --
--- Table structure for table `escrows`
 --
 
 
@@ -161,7 +153,6 @@ INSERT INTO `apps` (`id`, `app_id`, `app_name`, `app_fullname`, `app_summary`, `
 -- --------------------------------------------------------
 
 --
--- Table structure for table `estudents`
 --
 
 
@@ -169,7 +160,6 @@ INSERT INTO `apps` (`id`, `app_id`, `app_name`, `app_fullname`, `app_summary`, `
 -- --------------------------------------------------------
 
 --
--- Table structure for table `feedbacks`
 --
 
 
@@ -177,7 +167,6 @@ INSERT INTO `apps` (`id`, `app_id`, `app_name`, `app_fullname`, `app_summary`, `
 -- --------------------------------------------------------
 
 --
--- Table structure for table `forum_msgs`
 --
 
 
@@ -185,7 +174,6 @@ INSERT INTO `apps` (`id`, `app_id`, `app_name`, `app_fullname`, `app_summary`, `
 -- --------------------------------------------------------
 
 --
--- Table structure for table `group_msgs`
 --
 
 
@@ -203,7 +191,6 @@ INSERT INTO `apps` (`id`, `app_id`, `app_name`, `app_fullname`, `app_summary`, `
 -- --------------------------------------------------------
 
 --
--- Table structure for table `media`
 --
 
 
@@ -211,7 +198,6 @@ INSERT INTO `apps` (`id`, `app_id`, `app_name`, `app_fullname`, `app_summary`, `
 -- --------------------------------------------------------
 
 --
--- Table structure for table `messages`
 --
 
 
@@ -219,7 +205,6 @@ INSERT INTO `apps` (`id`, `app_id`, `app_name`, `app_fullname`, `app_summary`, `
 -- --------------------------------------------------------
 
 --
--- Table structure for table `notifications`
 --
 
 
@@ -227,7 +212,6 @@ INSERT INTO `apps` (`id`, `app_id`, `app_name`, `app_fullname`, `app_summary`, `
 -- --------------------------------------------------------
 
 --
--- Table structure for table `offers`
 --
 
 
@@ -256,7 +240,6 @@ INSERT INTO `options` (`id`, `name`, `value`, `others`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `orders`
 --
 
 
@@ -264,7 +247,6 @@ INSERT INTO `options` (`id`, `name`, `value`, `others`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `payments`
 --
 
 
@@ -272,7 +254,6 @@ INSERT INTO `options` (`id`, `name`, `value`, `others`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `roles`
 --
 
 
@@ -280,7 +261,6 @@ INSERT INTO `options` (`id`, `name`, `value`, `others`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `saas_currencies`
 --
 
 
@@ -288,7 +268,6 @@ INSERT INTO `options` (`id`, `name`, `value`, `others`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `saas_downloads`
 --
 
 
@@ -296,7 +275,6 @@ INSERT INTO `options` (`id`, `name`, `value`, `others`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `saas_licenses`
 --
 
 
@@ -304,7 +282,6 @@ INSERT INTO `options` (`id`, `name`, `value`, `others`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `saas_orders`
 --
 
 
@@ -312,7 +289,6 @@ INSERT INTO `options` (`id`, `name`, `value`, `others`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `saas_order_items`
 --
 
 
@@ -320,7 +296,6 @@ INSERT INTO `options` (`id`, `name`, `value`, `others`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `saas_payments`
 --
 
 
@@ -328,7 +303,6 @@ INSERT INTO `options` (`id`, `name`, `value`, `others`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `saas_pricing_plans`
 --
 
 
@@ -336,7 +310,6 @@ INSERT INTO `options` (`id`, `name`, `value`, `others`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `saas_products`
 --
 
 
@@ -344,7 +317,6 @@ INSERT INTO `options` (`id`, `name`, `value`, `others`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `saas_product_categories`
 --
 
 
@@ -352,7 +324,6 @@ INSERT INTO `options` (`id`, `name`, `value`, `others`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `saas_settings`
 --
 
 
@@ -360,7 +331,6 @@ INSERT INTO `options` (`id`, `name`, `value`, `others`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `saas_subscriptions`
 --
 
 
@@ -368,7 +338,6 @@ INSERT INTO `options` (`id`, `name`, `value`, `others`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `saas_vendors`
 --
 
 
@@ -376,7 +345,6 @@ INSERT INTO `options` (`id`, `name`, `value`, `others`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `subs`
 --
 
 
@@ -458,7 +426,6 @@ INSERT INTO `users` (`id`, `username`, `password`, `role`, `city`, `country`, `e
 -- --------------------------------------------------------
 
 --
--- Table structure for table `user_posts`
 --
 
 
@@ -466,7 +433,6 @@ INSERT INTO `users` (`id`, `username`, `password`, `role`, `city`, `country`, `e
 -- --------------------------------------------------------
 
 --
--- Table structure for table `wallets`
 --
 
 
@@ -474,7 +440,6 @@ INSERT INTO `users` (`id`, `username`, `password`, `role`, `city`, `country`, `e
 -- --------------------------------------------------------
 
 --
--- Table structure for table `wallet_transactions`
 --
 
 
@@ -532,112 +497,90 @@ ALTER TABLE `categories`
   ADD PRIMARY KEY (`id`);
 
 --
--- Indexes for table `comments`
 --
 
 
 --
--- Indexes for table `customers`
 --
 
 
 --
--- Indexes for table `email_logs`
 --
 
 
 --
--- Indexes for table `email_queue`
 --
 
 
 --
--- Indexes for table `escrows`
 --
 
 
 --
--- Indexes for table `media`
 --
 
 
 --
--- Indexes for table `messages`
 --
 
 
 --
--- Indexes for table `notifications`
 --
 
 
 --
--- Indexes for table `offers`
 --
 
 
 --
--- Indexes for table `payments`
 --
 
 
 --
--- Indexes for table `saas_currencies`
 --
 
 
 --
--- Indexes for table `saas_downloads`
 --
 
 
 --
--- Indexes for table `saas_licenses`
 --
 
 
 --
--- Indexes for table `saas_orders`
 --
 
 
 --
--- Indexes for table `saas_order_items`
 --
 
 
 --
--- Indexes for table `saas_payments`
 --
 
 
 --
--- Indexes for table `saas_pricing_plans`
 --
 
 
 --
--- Indexes for table `saas_products`
 --
 
 
 --
--- Indexes for table `saas_product_categories`
 --
 
 
 --
--- Indexes for table `saas_settings`
 --
 
 
 --
--- Indexes for table `saas_subscriptions`
 --
 
 
 --
--- Indexes for table `saas_vendors`
 --
 
 
@@ -652,17 +595,14 @@ ALTER TABLE `userlist`
 -- Indexes for table `user_experiences`
 --
 --
--- Indexes for table `user_posts`
 --
 
 
 --
--- Indexes for table `wallets`
 --
 
 
 --
--- Indexes for table `wallet_transactions`
 --
 
 
@@ -701,102 +641,82 @@ ALTER TABLE `blog_tags`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `email_logs`
 --
 
 
 --
--- AUTO_INCREMENT for table `email_queue`
 --
 
 
 --
--- AUTO_INCREMENT for table `escrows`
 --
 
 
 --
--- AUTO_INCREMENT for table `media`
 --
 
 
 --
--- AUTO_INCREMENT for table `messages`
 --
 
 
 --
--- AUTO_INCREMENT for table `notifications`
 --
 
 
 --
--- AUTO_INCREMENT for table `offers`
 --
 
 
 --
--- AUTO_INCREMENT for table `payments`
 --
 
 
 --
--- AUTO_INCREMENT for table `saas_currencies`
 --
 
 
 --
--- AUTO_INCREMENT for table `saas_downloads`
 --
 
 
 --
--- AUTO_INCREMENT for table `saas_licenses`
 --
 
 
 --
--- AUTO_INCREMENT for table `saas_orders`
 --
 
 
 --
--- AUTO_INCREMENT for table `saas_order_items`
 --
 
 
 --
--- AUTO_INCREMENT for table `saas_payments`
 --
 
 
 --
--- AUTO_INCREMENT for table `saas_pricing_plans`
 --
 
 
 --
--- AUTO_INCREMENT for table `saas_products`
 --
 
 
 --
--- AUTO_INCREMENT for table `saas_product_categories`
 --
 
 
 --
--- AUTO_INCREMENT for table `saas_settings`
 --
 
 
 --
--- AUTO_INCREMENT for table `saas_subscriptions`
 --
 
 
 --
--- AUTO_INCREMENT for table `saas_vendors`
 --
 
 
@@ -810,17 +730,14 @@ ALTER TABLE `userlist`
 -- AUTO_INCREMENT for table `user_experiences`
 --
 --
--- AUTO_INCREMENT for table `user_posts`
 --
 
 
 --
--- AUTO_INCREMENT for table `wallets`
 --
 
 
 --
--- AUTO_INCREMENT for table `wallet_transactions`
 --
 
 COMMIT;
