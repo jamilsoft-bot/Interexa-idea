@@ -94,15 +94,7 @@ INSERT INTO `apps` (`id`, `app_id`, `app_name`, `app_fullname`, `app_summary`, `
 -- Table structure for table `cart`
 --
 
-CREATE TABLE `cart` (
-  `id` int(11) NOT NULL,
-  `item_id` int(11) NOT NULL,
-  `quantity` int(11) NOT NULL,
-  `amount` int(11) NOT NULL,
-  `status` varchar(100) NOT NULL,
-  `date` datetime NOT NULL DEFAULT current_timestamp(),
-  `other` longtext NOT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
+
 
 -- --------------------------------------------------------
 
@@ -116,16 +108,7 @@ CREATE TABLE `cart` (
 -- Table structure for table `comments`
 --
 
-CREATE TABLE `comments` (
-  `id` int(11) NOT NULL,
-  `author` varchar(100) NOT NULL,
-  `message` longtext NOT NULL,
-  `email` varchar(100) NOT NULL,
-  `post_id` int(11) NOT NULL,
-  `date` datetime NOT NULL DEFAULT current_timestamp(),
-  `json` longtext DEFAULT NULL,
-  `owner` varchar(100) NOT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
+
 
 -- --------------------------------------------------------
 
@@ -133,17 +116,7 @@ CREATE TABLE `comments` (
 -- Table structure for table `course_contents`
 --
 
-CREATE TABLE `course_contents` (
-  `id` int(11) NOT NULL,
-  `from_id` int(11) NOT NULL,
-  `to_id` int(11) NOT NULL,
-  `subject` varchar(200) NOT NULL,
-  `content` longtext NOT NULL,
-  `date` datetime NOT NULL DEFAULT current_timestamp(),
-  `status` varchar(100) NOT NULL DEFAULT 'unread',
-  `visibility` varchar(100) NOT NULL DEFAULT 'sent',
-  `scope` varchar(100) NOT NULL DEFAULT 'all'
-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
+
 
 -- --------------------------------------------------------
 
@@ -151,20 +124,7 @@ CREATE TABLE `course_contents` (
 -- Table structure for table `customers`
 --
 
-CREATE TABLE `customers` (
-  `id` int(11) NOT NULL,
-  `name` varchar(500) NOT NULL,
-  `refcode` varchar(500) NOT NULL,
-  `email` varchar(500) NOT NULL,
-  `country` varchar(500) NOT NULL,
-  `address` varchar(500) NOT NULL,
-  `phone` varchar(300) NOT NULL,
-  `username` varchar(300) NOT NULL,
-  `city` varchar(300) NOT NULL,
-  `date` datetime NOT NULL DEFAULT current_timestamp(),
-  `status` varchar(100) NOT NULL DEFAULT 'active',
-  `others` longtext NOT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -172,24 +132,7 @@ CREATE TABLE `customers` (
 -- Table structure for table `ecorders`
 --
 
-CREATE TABLE `ecorders` (
-  `id` int(11) NOT NULL,
-  `customer_name` varchar(100) NOT NULL,
-  `cid` varchar(100) NOT NULL,
-  `price` varchar(100) NOT NULL,
-  `orderby` varchar(100) NOT NULL,
-  `phone` varchar(100) NOT NULL,
-  `email` varchar(100) NOT NULL,
-  `quantity` varchar(100) NOT NULL,
-  `period` varchar(100) NOT NULL,
-  `orderkey` varchar(100) NOT NULL,
-  `address` varchar(100) NOT NULL,
-  `cname` varchar(500) NOT NULL,
-  `cowner` varchar(100) NOT NULL,
-  `pshop` varchar(100) NOT NULL,
-  `status` varchar(100) NOT NULL,
-  `date` datetime NOT NULL DEFAULT current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
+
 
 -- --------------------------------------------------------
 
@@ -197,17 +140,7 @@ CREATE TABLE `ecorders` (
 -- Table structure for table `email_logs`
 --
 
-CREATE TABLE `email_logs` (
-  `id` int(11) NOT NULL,
-  `recipient` text NOT NULL,
-  `subject` varchar(255) NOT NULL,
-  `template` varchar(120) DEFAULT NULL,
-  `driver` varchar(40) DEFAULT NULL,
-  `status` varchar(20) NOT NULL,
-  `error_message` text DEFAULT NULL,
-  `meta` text DEFAULT NULL,
-  `created_at` datetime NOT NULL DEFAULT current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -215,21 +148,7 @@ CREATE TABLE `email_logs` (
 -- Table structure for table `email_queue`
 --
 
-CREATE TABLE `email_queue` (
-  `id` int(11) NOT NULL,
-  `recipient` text NOT NULL,
-  `subject` varchar(255) NOT NULL,
-  `html` longtext DEFAULT NULL,
-  `text` longtext DEFAULT NULL,
-  `options` longtext DEFAULT NULL,
-  `template` varchar(120) DEFAULT NULL,
-  `status` varchar(20) NOT NULL DEFAULT 'pending',
-  `attempts` int(11) NOT NULL DEFAULT 0,
-  `last_error` text DEFAULT NULL,
-  `created_at` datetime NOT NULL DEFAULT current_timestamp(),
-  `updated_at` datetime NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp(),
-  `sent_at` datetime DEFAULT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -237,17 +156,7 @@ CREATE TABLE `email_queue` (
 -- Table structure for table `escrows`
 --
 
-CREATE TABLE `escrows` (
-  `id` int(11) NOT NULL,
-  `application_id` int(11) NOT NULL,
-  `employer_id` int(11) NOT NULL,
-  `freelancer_id` int(11) NOT NULL,
-  `amount` decimal(10,2) NOT NULL,
-  `currency` varchar(10) DEFAULT 'NGN',
-  `status` enum('pending','funded','released','refunded','disputed') DEFAULT 'pending',
-  `created_at` timestamp NOT NULL DEFAULT current_timestamp(),
-  `updated_at` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -255,21 +164,7 @@ CREATE TABLE `escrows` (
 -- Table structure for table `estudents`
 --
 
-CREATE TABLE `estudents` (
-  `id` int(11) NOT NULL,
-  `name` varchar(500) NOT NULL,
-  `email` varchar(500) NOT NULL,
-  `password` varchar(500) NOT NULL,
-  `address` varchar(500) NOT NULL,
-  `passport` varchar(110) NOT NULL,
-  `qualification` varchar(100) NOT NULL,
-  `gender` varchar(50) NOT NULL,
-  `phone` varchar(50) NOT NULL,
-  `interest` longtext NOT NULL,
-  `status` varchar(100) NOT NULL DEFAULT 'pending',
-  `code` varchar(100) NOT NULL,
-  `date` datetime NOT NULL DEFAULT current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
+
 
 -- --------------------------------------------------------
 
@@ -277,16 +172,7 @@ CREATE TABLE `estudents` (
 -- Table structure for table `feedbacks`
 --
 
-CREATE TABLE `feedbacks` (
-  `id` int(11) NOT NULL,
-  `sender` varchar(100) NOT NULL,
-  `to_id` varchar(110) NOT NULL,
-  `subject` varchar(200) NOT NULL,
-  `message` longtext NOT NULL,
-  `email` varchar(100) NOT NULL,
-  `date` datetime NOT NULL DEFAULT current_timestamp(),
-  `data` longtext DEFAULT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
+
 
 -- --------------------------------------------------------
 
@@ -294,12 +180,7 @@ CREATE TABLE `feedbacks` (
 -- Table structure for table `forum_msgs`
 --
 
-CREATE TABLE `forum_msgs` (
-  `msg_id` int(11) NOT NULL,
-  `message` longtext NOT NULL,
-  `owner_id` int(11) NOT NULL,
-  `date` datetime NOT NULL DEFAULT current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
+
 
 -- --------------------------------------------------------
 
@@ -307,12 +188,7 @@ CREATE TABLE `forum_msgs` (
 -- Table structure for table `group_msgs`
 --
 
-CREATE TABLE `group_msgs` (
-  `msg_id` int(11) NOT NULL,
-  `message` longtext NOT NULL,
-  `owner_id` int(11) NOT NULL,
-  `date` datetime NOT NULL DEFAULT current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
+
 
 -- --------------------------------------------------------
 
@@ -330,16 +206,7 @@ CREATE TABLE `group_msgs` (
 -- Table structure for table `media`
 --
 
-CREATE TABLE `media` (
-  `id` int(11) NOT NULL,
-  `name` varchar(500) NOT NULL,
-  `size` varchar(100) NOT NULL,
-  `summary` varchar(500) NOT NULL,
-  `type` varchar(100) NOT NULL,
-  `status` varchar(100) NOT NULL DEFAULT 'approve',
-  `date` datetime NOT NULL DEFAULT current_timestamp(),
-  `owner` varchar(110) NOT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -347,19 +214,7 @@ CREATE TABLE `media` (
 -- Table structure for table `messages`
 --
 
-CREATE TABLE `messages` (
-  `id` int(11) NOT NULL,
-  `application_id` int(11) NOT NULL,
-  `sender_id` int(11) NOT NULL,
-  `receiver_id` int(11) NOT NULL,
-  `message` text NOT NULL,
-  `attachment` varchar(255) DEFAULT NULL,
-  `is_read` tinyint(1) DEFAULT 0,
-  `is_deleted` tinyint(1) DEFAULT 0,
-  `deleted_by` int(11) DEFAULT NULL,
-  `message_type` enum('text','file','system') DEFAULT 'text',
-  `created_at` timestamp NOT NULL DEFAULT current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -367,19 +222,7 @@ CREATE TABLE `messages` (
 -- Table structure for table `notifications`
 --
 
-CREATE TABLE `notifications` (
-  `id` int(11) NOT NULL,
-  `user_id` int(11) NOT NULL,
-  `application_id` int(11) DEFAULT NULL,
-  `message_id` int(11) DEFAULT NULL,
-  `title` varchar(150) NOT NULL,
-  `body` text NOT NULL,
-  `type` enum('message','application','status_update','payment','system') NOT NULL,
-  `is_read` tinyint(1) DEFAULT 0,
-  `is_seen` tinyint(1) DEFAULT 0,
-  `action_url` varchar(255) DEFAULT NULL,
-  `created_at` timestamp NOT NULL DEFAULT current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -387,17 +230,7 @@ CREATE TABLE `notifications` (
 -- Table structure for table `offers`
 --
 
-CREATE TABLE `offers` (
-  `id` int(11) NOT NULL,
-  `name` varchar(500) NOT NULL,
-  `type` varchar(200) NOT NULL,
-  `brand` varchar(500) NOT NULL,
-  `link` varchar(500) NOT NULL,
-  `image` varchar(300) NOT NULL,
-  `owner` varchar(100) NOT NULL,
-  `date` datetime NOT NULL DEFAULT current_timestamp(),
-  `status` varchar(100) NOT NULL DEFAULT 'approve'
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -426,24 +259,7 @@ INSERT INTO `options` (`id`, `name`, `value`, `others`) VALUES
 -- Table structure for table `orders`
 --
 
-CREATE TABLE `orders` (
-  `id` int(11) NOT NULL,
-  `customer_name` varchar(100) NOT NULL,
-  `pid` varchar(100) NOT NULL,
-  `price` varchar(100) NOT NULL,
-  `orderby` varchar(100) NOT NULL,
-  `phone` varchar(100) NOT NULL,
-  `email` varchar(100) NOT NULL,
-  `quantity` varchar(100) NOT NULL,
-  `shipping` varchar(100) NOT NULL,
-  `orderkey` varchar(100) NOT NULL,
-  `address` varchar(100) NOT NULL,
-  `pname` varchar(500) NOT NULL,
-  `powner` varchar(100) NOT NULL,
-  `pshop` varchar(100) NOT NULL,
-  `status` varchar(100) NOT NULL,
-  `date` datetime NOT NULL DEFAULT current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
+
 
 -- --------------------------------------------------------
 
@@ -451,18 +267,7 @@ CREATE TABLE `orders` (
 -- Table structure for table `payments`
 --
 
-CREATE TABLE `payments` (
-  `id` int(11) NOT NULL,
-  `escrow_id` int(11) NOT NULL,
-  `user_id` int(11) NOT NULL,
-  `amount` decimal(10,2) NOT NULL,
-  `currency` varchar(10) DEFAULT 'NGN',
-  `payment_type` enum('fund','release','refund') NOT NULL,
-  `payment_method` enum('wallet','card','bank_transfer') NOT NULL,
-  `status` enum('pending','successful','failed') DEFAULT 'pending',
-  `reference` varchar(100) DEFAULT NULL,
-  `created_at` timestamp NOT NULL DEFAULT current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -470,13 +275,7 @@ CREATE TABLE `payments` (
 -- Table structure for table `roles`
 --
 
-CREATE TABLE `roles` (
-  `id` int(11) NOT NULL,
-  `name` varchar(100) DEFAULT NULL,
-  `summary` varchar(50) DEFAULT NULL,
-  `category` varchar(50) DEFAULT NULL,
-  `date` datetime NOT NULL DEFAULT current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -484,13 +283,7 @@ CREATE TABLE `roles` (
 -- Table structure for table `saas_currencies`
 --
 
-CREATE TABLE `saas_currencies` (
-  `id` int(11) NOT NULL,
-  `code` varchar(10) NOT NULL,
-  `symbol` varchar(10) NOT NULL,
-  `exchange_rate` decimal(12,4) NOT NULL DEFAULT 1.0000,
-  `is_default` tinyint(1) NOT NULL DEFAULT 0
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -498,13 +291,7 @@ CREATE TABLE `saas_currencies` (
 -- Table structure for table `saas_downloads`
 --
 
-CREATE TABLE `saas_downloads` (
-  `id` int(11) NOT NULL,
-  `product_id` int(11) NOT NULL,
-  `file_path` varchar(255) NOT NULL,
-  `version` varchar(50) NOT NULL,
-  `created_at` datetime NOT NULL DEFAULT current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -512,19 +299,7 @@ CREATE TABLE `saas_downloads` (
 -- Table structure for table `saas_licenses`
 --
 
-CREATE TABLE `saas_licenses` (
-  `id` int(11) NOT NULL,
-  `user_id` int(11) NOT NULL,
-  `product_id` int(11) NOT NULL,
-  `order_item_id` int(11) DEFAULT NULL,
-  `license_key` varchar(255) NOT NULL,
-  `license_type` varchar(50) NOT NULL DEFAULT 'standard',
-  `issue_date` datetime NOT NULL DEFAULT current_timestamp(),
-  `expiry_date` datetime DEFAULT NULL,
-  `activation_count` int(11) NOT NULL DEFAULT 0,
-  `max_activations` int(11) NOT NULL DEFAULT 1,
-  `status` varchar(50) NOT NULL DEFAULT 'active'
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -532,16 +307,7 @@ CREATE TABLE `saas_licenses` (
 -- Table structure for table `saas_orders`
 --
 
-CREATE TABLE `saas_orders` (
-  `id` int(11) NOT NULL,
-  `user_id` int(11) NOT NULL,
-  `order_number` varchar(100) NOT NULL,
-  `total_amount` decimal(12,2) NOT NULL DEFAULT 0.00,
-  `currency_id` int(11) NOT NULL,
-  `status` varchar(50) NOT NULL DEFAULT 'pending',
-  `payment_method` varchar(50) NOT NULL DEFAULT 'flutterwave',
-  `created_at` datetime NOT NULL DEFAULT current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -549,15 +315,7 @@ CREATE TABLE `saas_orders` (
 -- Table structure for table `saas_order_items`
 --
 
-CREATE TABLE `saas_order_items` (
-  `id` int(11) NOT NULL,
-  `order_id` int(11) NOT NULL,
-  `product_id` int(11) NOT NULL,
-  `plan_id` int(11) DEFAULT NULL,
-  `quantity` int(11) NOT NULL DEFAULT 1,
-  `unit_price` decimal(12,2) NOT NULL DEFAULT 0.00,
-  `line_total` decimal(12,2) NOT NULL DEFAULT 0.00
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -565,17 +323,7 @@ CREATE TABLE `saas_order_items` (
 -- Table structure for table `saas_payments`
 --
 
-CREATE TABLE `saas_payments` (
-  `id` int(11) NOT NULL,
-  `order_id` int(11) NOT NULL,
-  `transaction_reference` varchar(255) NOT NULL,
-  `gateway` varchar(50) NOT NULL,
-  `amount` decimal(12,2) NOT NULL,
-  `status` varchar(50) NOT NULL DEFAULT 'pending',
-  `verified_at` datetime DEFAULT NULL,
-  `raw_response` text DEFAULT NULL,
-  `created_at` datetime NOT NULL DEFAULT current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -583,16 +331,7 @@ CREATE TABLE `saas_payments` (
 -- Table structure for table `saas_pricing_plans`
 --
 
-CREATE TABLE `saas_pricing_plans` (
-  `id` int(11) NOT NULL,
-  `product_id` int(11) NOT NULL,
-  `name` varchar(150) NOT NULL,
-  `amount` decimal(12,2) NOT NULL DEFAULT 0.00,
-  `currency_id` int(11) NOT NULL,
-  `billing_cycle` varchar(50) NOT NULL DEFAULT 'lifetime',
-  `trial_days` int(11) NOT NULL DEFAULT 0,
-  `status` varchar(50) NOT NULL DEFAULT 'active'
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -600,21 +339,7 @@ CREATE TABLE `saas_pricing_plans` (
 -- Table structure for table `saas_products`
 --
 
-CREATE TABLE `saas_products` (
-  `id` int(11) NOT NULL,
-  `vendor_id` int(11) DEFAULT NULL,
-  `category_id` int(11) DEFAULT NULL,
-  `name` varchar(255) NOT NULL,
-  `slug` varchar(255) NOT NULL,
-  `short_description` varchar(255) DEFAULT NULL,
-  `description` longtext DEFAULT NULL,
-  `features` text DEFAULT NULL,
-  `logo` varchar(255) DEFAULT NULL,
-  `version` varchar(50) DEFAULT NULL,
-  `is_subscription` tinyint(1) NOT NULL DEFAULT 0,
-  `status` varchar(50) NOT NULL DEFAULT 'active',
-  `created_at` datetime NOT NULL DEFAULT current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -622,13 +347,7 @@ CREATE TABLE `saas_products` (
 -- Table structure for table `saas_product_categories`
 --
 
-CREATE TABLE `saas_product_categories` (
-  `id` int(11) NOT NULL,
-  `name` varchar(150) NOT NULL,
-  `slug` varchar(180) NOT NULL,
-  `description` text DEFAULT NULL,
-  `type` varchar(50) NOT NULL DEFAULT 'jamilsoft'
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -636,11 +355,7 @@ CREATE TABLE `saas_product_categories` (
 -- Table structure for table `saas_settings`
 --
 
-CREATE TABLE `saas_settings` (
-  `id` int(11) NOT NULL,
-  `setting_key` varchar(150) NOT NULL,
-  `setting_value` text DEFAULT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -648,17 +363,7 @@ CREATE TABLE `saas_settings` (
 -- Table structure for table `saas_subscriptions`
 --
 
-CREATE TABLE `saas_subscriptions` (
-  `id` int(11) NOT NULL,
-  `user_id` int(11) NOT NULL,
-  `plan_id` int(11) NOT NULL,
-  `order_id` int(11) DEFAULT NULL,
-  `status` varchar(50) NOT NULL DEFAULT 'pending',
-  `start_date` datetime DEFAULT NULL,
-  `next_billing_date` datetime DEFAULT NULL,
-  `created_at` datetime NOT NULL DEFAULT current_timestamp(),
-  `updated_at` datetime NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -666,15 +371,7 @@ CREATE TABLE `saas_subscriptions` (
 -- Table structure for table `saas_vendors`
 --
 
-CREATE TABLE `saas_vendors` (
-  `id` int(11) NOT NULL,
-  `user_id` int(11) NOT NULL,
-  `company_name` varchar(255) NOT NULL,
-  `slug` varchar(255) NOT NULL,
-  `description` text DEFAULT NULL,
-  `status` varchar(50) NOT NULL DEFAULT 'active',
-  `created_at` datetime NOT NULL DEFAULT current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -682,19 +379,7 @@ CREATE TABLE `saas_vendors` (
 -- Table structure for table `subs`
 --
 
-CREATE TABLE `subs` (
-  `id` int(11) NOT NULL,
-  `name` varchar(500) NOT NULL,
-  `package` varchar(1100) NOT NULL,
-  `price` varchar(1100) NOT NULL,
-  `circle` varchar(110) NOT NULL,
-  `renewal_date` varchar(600) NOT NULL,
-  `starting_date` varchar(1100) NOT NULL,
-  `user_id` varchar(110) NOT NULL,
-  `date_reg` datetime NOT NULL DEFAULT current_timestamp(),
-  `status` varchar(1100) NOT NULL DEFAULT 'pending',
-  `code` varchar(1100) NOT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -776,24 +461,7 @@ INSERT INTO `users` (`id`, `username`, `password`, `role`, `city`, `country`, `e
 -- Table structure for table `user_posts`
 --
 
-CREATE TABLE `user_posts` (
-  `post_id` int(11) NOT NULL,
-  `title` varchar(255) NOT NULL,
-  `category` varchar(400) NOT NULL,
-  `skills` text DEFAULT NULL,
-  `minbudget` varchar(300) DEFAULT NULL,
-  `maxbudget` varchar(500) NOT NULL,
-  `description` text DEFAULT NULL,
-  `user_id` varchar(500) NOT NULL,
-  `duration` varchar(110) NOT NULL,
-  `type` varchar(500) NOT NULL DEFAULT 'project',
-  `location` varchar(500) NOT NULL,
-  `files` varchar(500) NOT NULL,
-  `image` varchar(1100) NOT NULL,
-  `jobtype` varchar(500) NOT NULL DEFAULT 'Full-time',
-  `keywords` varchar(500) NOT NULL,
-  `date` datetime NOT NULL DEFAULT current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -801,15 +469,7 @@ CREATE TABLE `user_posts` (
 -- Table structure for table `wallets`
 --
 
-CREATE TABLE `wallets` (
-  `id` int(11) NOT NULL,
-  `user_id` int(11) NOT NULL,
-  `balance` decimal(12,2) DEFAULT 0.00,
-  `currency` varchar(10) DEFAULT 'NGN',
-  `status` enum('active','frozen') DEFAULT 'active',
-  `created_at` timestamp NOT NULL DEFAULT current_timestamp(),
-  `updated_at` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 -- --------------------------------------------------------
 
@@ -817,19 +477,7 @@ CREATE TABLE `wallets` (
 -- Table structure for table `wallet_transactions`
 --
 
-CREATE TABLE `wallet_transactions` (
-  `id` int(11) NOT NULL,
-  `wallet_id` int(11) NOT NULL,
-  `user_id` int(11) NOT NULL,
-  `amount` decimal(12,2) NOT NULL,
-  `balance_before` decimal(12,2) NOT NULL,
-  `balance_after` decimal(12,2) NOT NULL,
-  `transaction_type` enum('credit','debit') NOT NULL,
-  `reason` enum('escrow_release','escrow_fund','refund','withdrawal','commission','manual_adjustment') NOT NULL,
-  `reference` varchar(100) DEFAULT NULL,
-  `meta` text DEFAULT NULL,
-  `created_at` timestamp NOT NULL DEFAULT current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 
 --
 -- Indexes for dumped tables
@@ -886,168 +534,112 @@ ALTER TABLE `categories`
 --
 -- Indexes for table `comments`
 --
-ALTER TABLE `comments`
-  ADD PRIMARY KEY (`id`);
+
 
 --
 -- Indexes for table `customers`
 --
-ALTER TABLE `customers`
-  ADD PRIMARY KEY (`id`),
-  ADD UNIQUE KEY `username` (`username`),
-  ADD UNIQUE KEY `email` (`email`),
-  ADD UNIQUE KEY `refcode` (`refcode`);
+
 
 --
 -- Indexes for table `email_logs`
 --
-ALTER TABLE `email_logs`
-  ADD PRIMARY KEY (`id`);
+
 
 --
 -- Indexes for table `email_queue`
 --
-ALTER TABLE `email_queue`
-  ADD PRIMARY KEY (`id`);
+
 
 --
 -- Indexes for table `escrows`
 --
-ALTER TABLE `escrows`
-  ADD PRIMARY KEY (`id`),
-  ADD KEY `idx_application` (`application_id`),
-  ADD KEY `idx_status` (`status`);
+
 
 --
 -- Indexes for table `media`
 --
-ALTER TABLE `media`
-  ADD PRIMARY KEY (`id`);
+
 
 --
 -- Indexes for table `messages`
 --
-ALTER TABLE `messages`
-  ADD PRIMARY KEY (`id`),
-  ADD KEY `idx_application` (`application_id`),
-  ADD KEY `idx_sender` (`sender_id`),
-  ADD KEY `idx_receiver` (`receiver_id`),
-  ADD KEY `idx_read` (`is_read`);
+
 
 --
 -- Indexes for table `notifications`
 --
-ALTER TABLE `notifications`
-  ADD PRIMARY KEY (`id`),
-  ADD KEY `idx_user` (`user_id`),
-  ADD KEY `idx_read` (`is_read`),
-  ADD KEY `idx_type` (`type`),
-  ADD KEY `fk_notification_application` (`application_id`),
-  ADD KEY `fk_notification_message` (`message_id`);
+
 
 --
 -- Indexes for table `offers`
 --
-ALTER TABLE `offers`
-  ADD PRIMARY KEY (`id`);
+
 
 --
 -- Indexes for table `payments`
 --
-ALTER TABLE `payments`
-  ADD PRIMARY KEY (`id`),
-  ADD UNIQUE KEY `reference` (`reference`),
-  ADD KEY `idx_escrow` (`escrow_id`),
-  ADD KEY `idx_user` (`user_id`);
+
 
 --
 -- Indexes for table `saas_currencies`
 --
-ALTER TABLE `saas_currencies`
-  ADD PRIMARY KEY (`id`),
-  ADD UNIQUE KEY `saas_currencies_code_unique` (`code`);
+
 
 --
 -- Indexes for table `saas_downloads`
 --
-ALTER TABLE `saas_downloads`
-  ADD PRIMARY KEY (`id`),
-  ADD KEY `saas_downloads_product_idx` (`product_id`);
+
 
 --
 -- Indexes for table `saas_licenses`
 --
-ALTER TABLE `saas_licenses`
-  ADD PRIMARY KEY (`id`),
-  ADD UNIQUE KEY `saas_licenses_key_unique` (`license_key`),
-  ADD KEY `saas_licenses_user_idx` (`user_id`);
+
 
 --
 -- Indexes for table `saas_orders`
 --
-ALTER TABLE `saas_orders`
-  ADD PRIMARY KEY (`id`),
-  ADD UNIQUE KEY `saas_orders_number_unique` (`order_number`),
-  ADD KEY `saas_orders_user_idx` (`user_id`);
+
 
 --
 -- Indexes for table `saas_order_items`
 --
-ALTER TABLE `saas_order_items`
-  ADD PRIMARY KEY (`id`),
-  ADD KEY `saas_order_items_order_idx` (`order_id`);
+
 
 --
 -- Indexes for table `saas_payments`
 --
-ALTER TABLE `saas_payments`
-  ADD PRIMARY KEY (`id`),
-  ADD KEY `saas_payments_order_idx` (`order_id`),
-  ADD KEY `saas_payments_ref_idx` (`transaction_reference`);
+
 
 --
 -- Indexes for table `saas_pricing_plans`
 --
-ALTER TABLE `saas_pricing_plans`
-  ADD PRIMARY KEY (`id`),
-  ADD KEY `saas_pricing_product_idx` (`product_id`);
+
 
 --
 -- Indexes for table `saas_products`
 --
-ALTER TABLE `saas_products`
-  ADD PRIMARY KEY (`id`),
-  ADD UNIQUE KEY `saas_products_slug_unique` (`slug`),
-  ADD KEY `saas_products_vendor_idx` (`vendor_id`);
+
 
 --
 -- Indexes for table `saas_product_categories`
 --
-ALTER TABLE `saas_product_categories`
-  ADD PRIMARY KEY (`id`),
-  ADD UNIQUE KEY `saas_categories_slug_unique` (`slug`);
+
 
 --
 -- Indexes for table `saas_settings`
 --
-ALTER TABLE `saas_settings`
-  ADD PRIMARY KEY (`id`),
-  ADD UNIQUE KEY `saas_settings_key_unique` (`setting_key`);
+
 
 --
 -- Indexes for table `saas_subscriptions`
 --
-ALTER TABLE `saas_subscriptions`
-  ADD PRIMARY KEY (`id`),
-  ADD KEY `saas_subscriptions_user_idx` (`user_id`);
+
 
 --
 -- Indexes for table `saas_vendors`
 --
-ALTER TABLE `saas_vendors`
-  ADD PRIMARY KEY (`id`),
-  ADD UNIQUE KEY `saas_vendors_slug_unique` (`slug`),
-  ADD KEY `saas_vendors_user_idx` (`user_id`);
+
 
 --
 -- Indexes for table `userlist`
@@ -1062,25 +654,17 @@ ALTER TABLE `userlist`
 --
 -- Indexes for table `user_posts`
 --
-ALTER TABLE `user_posts`
-  ADD PRIMARY KEY (`post_id`);
+
 
 --
 -- Indexes for table `wallets`
 --
-ALTER TABLE `wallets`
-  ADD PRIMARY KEY (`id`),
-  ADD UNIQUE KEY `user_id` (`user_id`),
-  ADD KEY `idx_user` (`user_id`);
+
 
 --
 -- Indexes for table `wallet_transactions`
 --
-ALTER TABLE `wallet_transactions`
-  ADD PRIMARY KEY (`id`),
-  ADD UNIQUE KEY `reference` (`reference`),
-  ADD KEY `idx_wallet` (`wallet_id`),
-  ADD KEY `idx_user` (`user_id`);
+
 
 --
 -- AUTO_INCREMENT for dumped tables
@@ -1119,122 +703,102 @@ ALTER TABLE `blog_tags`
 --
 -- AUTO_INCREMENT for table `email_logs`
 --
-ALTER TABLE `email_logs`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `email_queue`
 --
-ALTER TABLE `email_queue`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `escrows`
 --
-ALTER TABLE `escrows`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `media`
 --
-ALTER TABLE `media`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `messages`
 --
-ALTER TABLE `messages`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `notifications`
 --
-ALTER TABLE `notifications`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `offers`
 --
-ALTER TABLE `offers`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `payments`
 --
-ALTER TABLE `payments`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `saas_currencies`
 --
-ALTER TABLE `saas_currencies`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `saas_downloads`
 --
-ALTER TABLE `saas_downloads`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `saas_licenses`
 --
-ALTER TABLE `saas_licenses`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `saas_orders`
 --
-ALTER TABLE `saas_orders`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `saas_order_items`
 --
-ALTER TABLE `saas_order_items`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `saas_payments`
 --
-ALTER TABLE `saas_payments`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `saas_pricing_plans`
 --
-ALTER TABLE `saas_pricing_plans`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `saas_products`
 --
-ALTER TABLE `saas_products`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `saas_product_categories`
 --
-ALTER TABLE `saas_product_categories`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `saas_settings`
 --
-ALTER TABLE `saas_settings`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `saas_subscriptions`
 --
-ALTER TABLE `saas_subscriptions`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `saas_vendors`
 --
-ALTER TABLE `saas_vendors`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `userlist`
@@ -1248,20 +812,17 @@ ALTER TABLE `userlist`
 --
 -- AUTO_INCREMENT for table `user_posts`
 --
-ALTER TABLE `user_posts`
-  MODIFY `post_id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `wallets`
 --
-ALTER TABLE `wallets`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 
 --
 -- AUTO_INCREMENT for table `wallet_transactions`
 --
-ALTER TABLE `wallet_transactions`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
