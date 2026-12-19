@@ -124,29 +124,11 @@ INSERT INTO `users` (`id`, `username`, `password`, `role`, `city`, `country`, `e
 ALTER TABLE `apps`
   ADD PRIMARY KEY (`id`);
 
-ALTER TABLE `blog_categories`
-  ADD PRIMARY KEY (`id`),
-  ADD UNIQUE KEY `blog_categories_slug_unique` (`slug`);
 
-ALTER TABLE `blog_posts`
-  ADD PRIMARY KEY (`id`),
-  ADD UNIQUE KEY `blog_posts_slug_unique` (`slug`),
-  ADD KEY `blog_posts_category_idx` (`category_id`);
 
-ALTER TABLE `blog_post_tags`
-  ADD PRIMARY KEY (`post_id`,`tag_id`),
-  ADD KEY `blog_post_tags_tag_idx` (`tag_id`);
 
-ALTER TABLE `blog_subscribers`
-  ADD PRIMARY KEY (`id`),
-  ADD UNIQUE KEY `blog_subscribers_email_unique` (`email`);
 
-ALTER TABLE `blog_tags`
-  ADD PRIMARY KEY (`id`),
-  ADD UNIQUE KEY `blog_tags_slug_unique` (`slug`);
 
-ALTER TABLE `categories`
-  ADD PRIMARY KEY (`id`);
 
 
 
@@ -182,17 +164,9 @@ ALTER TABLE `userlist`
 ALTER TABLE `apps`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
-ALTER TABLE `blog_categories`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
-ALTER TABLE `blog_posts`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
-ALTER TABLE `blog_subscribers`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
-ALTER TABLE `blog_tags`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
 
 
