@@ -56,24 +56,6 @@ CREATE TABLE `apps` (
 
 
 
-CREATE TABLE `options` (
-  `id` int(11) NOT NULL,
-  `name` varchar(100) NOT NULL,
-  `value` longtext NOT NULL,
-  `others` longtext DEFAULT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
-
-INSERT INTO `options` (`id`, `name`, `value`, `others`) VALUES
-(1, 'cprofile', '{\"name\":\"Jamilsoft Technologies\",\"summary\":\"Jamilsoft Technologies\",\"industry\":\"Jamilsoft Technologies\",\"country\":\"Nigeria\",\"city\":\"Bauchi\",\"street\":\"Gwallaga Street\",\"website\":\"Jamilsoft Technologies\",\"email\":\"myakububauchi@gmail.com\",\"phone\":\"+2349011050365\",\"rc\":\"877\"}', NULL);
-
-
-
-
-
-
-
-
-
 CREATE TABLE `userlist` (
   `user_id` int(11) NOT NULL,
   `email` varchar(500) NOT NULL,
@@ -235,50 +217,6 @@ ALTER TABLE `userlist`
 
 
 
-
-CREATE TABLE `user_passkeys` (
-  `id` int(11) NOT NULL,
-  `user_id` int(11) NOT NULL,
-  `credential_id` varchar(512) NOT NULL,
-  `public_key_cose` mediumtext NOT NULL,
-  `sign_count` bigint(20) UNSIGNED NOT NULL DEFAULT 0,
-  `transports` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_bin DEFAULT NULL CHECK (json_valid(`transports`)),
-  `aaguid` varchar(64) DEFAULT NULL,
-  `device_name` varchar(255) DEFAULT NULL,
-  `last_used_at` datetime DEFAULT NULL,
-  `revoked_at` datetime DEFAULT NULL,
-  `created_at` timestamp NULL DEFAULT current_timestamp(),
-  `updated_at` timestamp NULL DEFAULT current_timestamp() ON UPDATE current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
-
-ALTER TABLE `user_passkeys`
-  ADD PRIMARY KEY (`id`),
-  ADD UNIQUE KEY `user_passkeys_credential_id_unique` (`credential_id`),
-  ADD KEY `user_passkeys_user_id_index` (`user_id`);
-
-ALTER TABLE `user_passkeys`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
-
-
-CREATE TABLE `webauthn_challenges` (
-  `id` int(11) NOT NULL,
-  `session_id` varchar(255) NOT NULL,
-  `challenge` varchar(255) NOT NULL,
-  `challenge_type` varchar(20) NOT NULL,
-  `user_id` int(11) DEFAULT NULL,
-  `expires_at` datetime NOT NULL,
-  `created_at` timestamp NULL DEFAULT current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
-
-ALTER TABLE `webauthn_challenges`
-  ADD PRIMARY KEY (`id`),
-  ADD UNIQUE KEY `webauthn_challenges_challenge_unique` (`challenge`),
-  ADD KEY `webauthn_challenges_type_index` (`challenge_type`),
-  ADD KEY `webauthn_challenges_user_id_index` (`user_id`),
-  ADD KEY `webauthn_challenges_expires_at_index` (`expires_at`);
-
-ALTER TABLE `webauthn_challenges`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
 COMMIT;
 
